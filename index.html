@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<!--
+  BRO RENO & DECO: laman utama (versi makeover)
+  Satu fail sahaja (HTML + CSS + JS).
+
+  Gambar diambil terus dari media WordPress sedia ada:
+    https://brorenodeco.com/wp-content/uploads/2024/11/
+  Jika pindah hosting, muat turun gambar tersebut ke folder sendiri (contoh "images/")
+  dan buat find & replace alamat di atas dengan "images/".
+
+  Nombor telefon / WhatsApp: cari "60148138485".
+-->
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BRO RENO &amp; DECO | Renovasi &amp; Ubahsuai Rumah di Shah Alam</title>
+<meta name="description" content="Renovasi rumah &amp; office di Shah Alam: bina rumah atas tanah sendiri, extend dapur, baik pulih tandas, wiring, tiles &amp; waterproofing. WhatsApp 014-813 8485.">
+<link rel="canonical" href="https://brorenodeco.com/">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ms_MY">
+<meta property="og:site_name" content="BRO RENO &amp; DECO">
+<meta property="og:title" content="BRO RENO &amp; DECO | Bina Rumah Impian Anda">
+<meta property="og:description" content="Renovasi rumah &amp; office, bina rumah atas tanah sendiri, baik pulih tandas, wiring dan banyak lagi di sekitar Shah Alam dan Klang.">
+<meta property="og:url" content="https://brorenodeco.com/">
+<meta property="og:image" content="https://brorenodeco.com/wp-content/uploads/2024/11/Reno-Hero-Poster-Collection-1024x1024.jpg">
+<link rel="icon" href="https://brorenodeco.com/wp-content/uploads/2024/11/favicon-broreno-300x300.jpg">
+<link rel="apple-touch-icon" href="https://brorenodeco.com/wp-content/uploads/2024/11/favicon-broreno.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&amp;family=Roboto:wght@400;500;700;900&amp;display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="https://brorenodeco.com/wp-content/uploads/2024/11/renovation-banner.jpg">
+<style>
+:root{
+  --red:#F24147;
+  --orange:#DC8D1F;
+  --red-ink:#D42F37;
+  --grad:linear-gradient(50deg,#F24147 0%,#DC8D1F 100%);
+  --ink:#1f1f1f;
+  --muted:#5a5a5a;
+  --line:#e4e4e4;
+  --soft:#f3f3f3;
+  --check:#05BD5A;
+  --wa:#25D366;
+  --f-head:"Roboto",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --f-body:"Montserrat",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --wrap:1200px;
+  --gutter:clamp(20px,4vw,40px);
+  --hdr:84px;
+  --sec:clamp(64px,8vw,104px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;font-family:var(--f-body);font-size:16px;line-height:1.7;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+body.lb-open{overflow:hidden}
+img,svg{display:block}
+img{max-width:100%;height:auto}
+a{color:inherit}
+button{font:inherit;color:inherit}
+h1,h2,h3{margin:0;font-family:var(--f-head);line-height:1.15}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:calc(var(--wrap) + 2 * var(--gutter));margin-inline:auto;padding-inline:var(--gutter)}
+.icon{width:1em;height:1em;flex:none;fill:currentColor}
+.skip{position:absolute;left:16px;top:-100px;z-index:100;padding:10px 16px;border-radius:4px;background:#fff;color:#000;font-weight:600}
+.skip:focus{top:16px}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+main > section{scroll-margin-top:var(--hdr)}
+
+/* Butang */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 26px;border:0;border-radius:4px;font-family:var(--f-head);font-size:15px;font-weight:700;letter-spacing:.05em;line-height:1.2;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:filter .2s,box-shadow .2s,transform .2s}
+.btn .icon{font-size:18px}
+.btn:active{transform:translateY(1px)}
+.btn--grad{background:var(--grad);color:#000}
+.btn--grad:hover{filter:brightness(1.08)}
+.btn--ghost{color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.5)}
+.btn--ghost:hover{box-shadow:inset 0 0 0 2px #fff}
+.btn--wa{min-height:44px;padding:10px 22px;background:var(--wa);color:#000;font-weight:600;letter-spacing:0;text-transform:none}
+.btn--wa:hover{filter:brightness(1.06)}
+.btn--sm{min-height:44px;padding:10px 20px;font-size:14px}
+
+/* Header */
+.hdr{position:sticky;top:0;z-index:40;background:#fff;transition:box-shadow .25s}
+.hdr.is-scrolled{box-shadow:0 1px 0 var(--line),0 10px 30px rgba(0,0,0,.07)}
+.hdr__in{display:flex;align-items:center;gap:24px;height:var(--hdr)}
+.hdr__logo{flex:none}
+.hdr__logo img{width:auto;height:58px}
+.nav-wrap{flex:1;display:flex;justify-content:center}
+.nav{display:flex;gap:clamp(22px,3.2vw,44px);margin:0;padding:0;list-style:none}
+.nav a{position:relative;display:block;padding:10px 0;font-family:var(--f-head);font-size:14px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:#000;transition:color .2s}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:2px;background:var(--grad);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.nav a:hover,.nav a[aria-current="true"]{color:var(--red-ink)}
+.nav a:hover::after,.nav a[aria-current="true"]::after{transform:scaleX(1)}
+.nav-wrap .btn{display:none}
+.nav-toggle{display:none;width:48px;height:48px;margin-left:auto;padding:12px;border:0;background:none;color:var(--red);cursor:pointer}
+.nav-toggle span{display:block;height:3px;border-radius:2px;background:currentColor;transition:transform .25s,opacity .2s}
+.nav-toggle span + span{margin-top:5px}
+.hdr.is-open .nav-toggle span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.hdr.is-open .nav-toggle span:nth-child(2){opacity:0}
+.hdr.is-open .nav-toggle span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+
+/* Hero */
+.hero{position:relative;isolation:isolate;overflow:hidden;color:#fff;background:#000 url("https://brorenodeco.com/wp-content/uploads/2024/11/renovation-banner.jpg") center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,rgba(0,0,0,.93) 0%,rgba(0,0,0,.8) 45%,rgba(30,24,24,.5) 100%)}
+.hero__grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);align-items:center;gap:clamp(32px,4vw,64px);min-height:min(760px,calc(100svh - var(--hdr)));padding-block:clamp(48px,7vw,88px)}
+.hero h1{max-width:11ch;margin-bottom:22px;font-size:clamp(2.6rem,1.4rem + 4vw,4.5rem);font-weight:900;line-height:1;letter-spacing:-.02em}
+.hero__lead{margin-bottom:14px;font-family:var(--f-head);font-size:17px;font-weight:500;color:rgba(255,255,255,.82)}
+.checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 28px;margin:0 0 34px;padding:0;list-style:none}
+.checks li{display:flex;align-items:flex-start;gap:10px;padding:5px 0;font-size:15px;line-height:1.45}
+.checks .icon{margin-top:1px;font-size:18px;color:var(--check)}
+.hero__cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero__art img{width:100%;max-width:580px;margin-inline:auto;filter:drop-shadow(0 34px 40px rgba(0,0,0,.5))}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.hero h1,.hero__lead,.checks,.hero__cta{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.hero__lead{animation-delay:.08s}
+.checks{animation-delay:.14s}
+.hero__cta{animation-delay:.2s}
+.hero__art img{animation:rise 1s .18s cubic-bezier(.2,.7,.2,1) both}
+
+/* Seksyen umum */
+.sec{padding-block:var(--sec)}
+.sec--dark{background:#000;color:#fff}
+.sec--light{background:#fff}
+.sec__head{max-width:680px;margin:0 auto clamp(32px,4.5vw,52px);text-align:center}
+.sec__title{font-size:clamp(2rem,1.5rem + 1.8vw,2.75rem);font-weight:700;letter-spacing:-.01em;color:var(--red)}
+.sec__intro{margin:12px 0 0;color:rgba(255,255,255,.72)}
+
+/* Produk */
+.products{--cols:4;--gx:clamp(16px,2.4vw,32px);display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(28px,3vw,44px) var(--gx)}
+.prod{display:flex;flex-direction:column;align-items:center;width:calc((100% - (var(--cols) - 1) * var(--gx)) / var(--cols));text-align:center}
+.prod__media{position:relative;width:100%}
+.prod__zoom{display:block;width:100%;aspect-ratio:1;padding:0;border:0;border-radius:8px;overflow:hidden;background:#fff;cursor:zoom-in}
+.prod__zoom img{width:100%;height:100%;object-fit:contain;transition:transform .35s ease}
+.prod__zoom:hover img{transform:scale(1.03)}
+.prod__dots{position:absolute;left:50%;bottom:8px;display:flex;padding:0 4px;border-radius:999px;background:rgba(0,0,0,.6);transform:translateX(-50%)}
+.prod__dots button{display:grid;place-items:center;width:24px;height:24px;padding:0;border:0;background:none;cursor:pointer}
+.prod__dots button::before{content:"";width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.5);transition:background-color .2s,transform .2s}
+.prod__dots button[aria-current="true"]::before{background:#fff;transform:scale(1.15)}
+.prod__name{display:flex;align-items:center;justify-content:center;min-height:2.6em;margin:16px 0 12px;font-size:15px;font-weight:700;line-height:1.3;letter-spacing:.04em;text-transform:uppercase}
+.prod .btn--wa{margin-top:auto}
+
+/* Galeri */
+.tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:1000px;margin:0 auto 28px}
+.tab{padding:9px 16px;border:1px solid var(--line);border-radius:999px;background:#fff;font-family:var(--f-head);font-size:14px;font-weight:500;line-height:1.3;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s}
+.tab:hover{border-color:#b9b9b9}
+.tab[aria-pressed="true"]{border-color:#000;background:#000;color:#fff}
+.gal{--row:220px;--gap:10px;display:flex;flex-wrap:wrap;gap:var(--gap);min-height:var(--row)}
+.gal::after{content:"";flex-grow:999999}
+.gal__item{position:relative;flex:var(--ar) 1 calc(var(--ar) * var(--row));aspect-ratio:var(--ar);padding:0;border:0;border-radius:4px;overflow:hidden;background:var(--soft);cursor:zoom-in}
+.gal__item img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.gal__item:hover img{transform:scale(1.04)}
+.area{max-width:820px;margin:clamp(40px,6vw,64px) auto 0;text-align:center}
+.area__title{display:inline-flex;align-items:center;gap:8px;margin-bottom:16px;font-size:18px;font-weight:700}
+.area__title .icon{font-size:20px;color:var(--red)}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{padding:6px 14px;border-radius:999px;background:var(--soft);font-size:14px;font-weight:500;line-height:1.4}
+.area__note{margin:14px 0 28px;font-size:15px;color:var(--muted)}
+
+/* Tentang kami */
+.about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;gap:clamp(36px,5vw,80px)}
+.about .sec__title{margin-bottom:24px}
+.about p{max-width:62ch;line-height:1.85;color:rgba(255,255,255,.85)}
+.about p:last-child{margin-bottom:0}
+.about strong{font-weight:600;color:#fff}
+.about__img img{width:100%;border-radius:8px}
+
+/* Footer */
+.ftr{padding-block:56px 44px;background:#fff}
+.ftr__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) minmax(0,1fr);gap:36px 56px;align-items:start}
+.ftr__logo img{width:132px}
+.ftr__title{margin-bottom:14px;font-size:16px;font-weight:700}
+.ftr__list{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.ftr__list a{display:inline-flex;align-items:flex-start;gap:10px;font-size:15px;line-height:1.5;text-decoration:none;color:var(--ink);transition:color .2s}
+.ftr__list a:hover{color:var(--red-ink)}
+.ftr__list .icon{margin-top:3px;font-size:17px;color:var(--red)}
+.bar{position:relative;padding:22px 0;background:#000;font-size:13px;text-align:center;color:rgba(255,255,255,.85)}
+.bar::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:var(--grad)}
+.bar p{margin:0}
+
+/* Butang terapung */
+.fab{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:45;display:grid;gap:12px}
+.fab a{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;color:#fff;box-shadow:0 10px 24px rgba(0,0,0,.28);transition:transform .2s}
+.fab a:hover{transform:translateY(-2px)}
+.fab .icon{font-size:26px}
+.fab__call{background:var(--red)}
+.fab__wa{background:var(--wa)}
+
+/* Lightbox */
+.lb{position:fixed;inset:0;z-index:60;display:grid;grid-template-columns:72px minmax(0,1fr) 72px;align-items:center;padding:56px 8px 32px;background:rgba(0,0,0,.94)}
+.lb[hidden]{display:none}
+.lb__fig{grid-column:2;grid-row:1;display:flex;flex-direction:column;align-items:center;gap:14px;min-height:0;margin:0}
+.lb__img{width:auto;max-width:100%;max-height:calc(100vh - 150px);max-height:calc(100svh - 150px);border-radius:4px;background:#111}
+.lb__cap{font-size:14px;text-align:center;color:rgba(255,255,255,.8)}
+.lb__btn{display:grid;place-items:center;width:48px;height:48px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.12);color:#fff;cursor:pointer;transition:background-color .2s}
+.lb__btn:hover{background:rgba(255,255,255,.24)}
+.lb__btn[hidden]{display:none}
+.lb__btn .icon{font-size:24px}
+.lb__prev{grid-column:1;grid-row:1;justify-self:center}
+.lb__next{grid-column:3;grid-row:1;justify-self:center}
+.lb__close{position:absolute;top:12px;right:12px}
+
+/* Responsif */
+@media (max-width:1024px){
+  .products{--cols:3}
+  .gal{--row:170px}
+}
+@media (max-width:900px){
+  :root{--hdr:72px}
+  .hdr__logo img{height:50px}
+  .hdr__cta{display:none}
+  .nav-toggle{display:block}
+  .nav-wrap{position:fixed;left:0;right:0;top:var(--hdr);display:block;padding:8px var(--gutter) 24px;border-top:1px solid var(--line);background:#fff;box-shadow:0 20px 40px rgba(0,0,0,.12);opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .2s,transform .2s,visibility .2s}
+  .hdr.is-open .nav-wrap{opacity:1;visibility:visible;transform:none}
+  .nav{flex-direction:column;gap:0}
+  .nav a{padding:15px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .nav a::after{display:none}
+  .nav-wrap .btn{display:flex;width:100%;margin-top:20px}
+  .hero__grid{grid-template-columns:1fr;min-height:0}
+  .hero__art img{max-width:440px}
+  .about{grid-template-columns:1fr}
+  .about__img{max-width:520px}
+}
+@media (max-width:760px){
+  .ftr__grid{grid-template-columns:1fr 1fr}
+  .ftr__logo{grid-column:1 / -1}
+}
+@media (max-width:680px){
+  .products{--cols:2}
+  .prod__name{font-size:13px}
+  .prod .btn--wa{width:100%;padding-inline:12px}
+  .gal{--row:92px;--gap:6px}
+  .tabs{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;margin-inline:calc(-1 * var(--gutter));padding:2px var(--gutter) 6px;scrollbar-width:none;scroll-snap-type:x proximity}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{flex:none;scroll-snap-align:start}
+  .lb{grid-template-columns:minmax(0,1fr);padding:64px 10px 96px}
+  .lb__fig{grid-column:1}
+  .lb__prev,.lb__next{position:absolute;bottom:24px}
+  .lb__prev{left:calc(50% - 64px)}
+  .lb__next{right:calc(50% - 64px)}
+}
+@media (max-width:560px){
+  .checks{grid-template-columns:1fr}
+  .hero__cta .btn{flex:1 1 100%}
+}
+@media (max-width:520px){
+  .ftr__grid{grid-template-columns:1fr}
+  .bar{padding-right:84px;text-align:left}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "GeneralContractor",
+  "name": "BRO RENO & DECO",
+  "url": "https://brorenodeco.com/",
+  "logo": "https://brorenodeco.com/wp-content/uploads/2024/11/logo_BRO_RENO_DECO.png",
+  "image": "https://brorenodeco.com/wp-content/uploads/2024/11/Reno-Hero-Poster-Collection.jpg",
+  "telephone": "+60148138485",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Jalan Tembusu, Kampung Melayu Subang, U5",
+    "addressLocality": "Shah Alam",
+    "addressRegion": "Selangor",
+    "addressCountry": "MY"
+  },
+  "areaServed": ["Shah Alam", "Bukit Jelutong", "Subang Bestari", "Kg Melayu Subang", "Puncak Alam", "Saujana Utama", "Sungai Buloh", "Kapar", "Elmina", "Jeram", "Meru", "Bukit Raja", "Bukit Cherakah", "Rawang", "Klang"],
+  "sameAs": ["https://www.tiktok.com/@bro.renodeco", "https://www.facebook.com/Brorenonpaint"]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Langkau ke kandungan</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></symbol>
+  <symbol id="i-tiktok" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M13.5 22v-8.2h2.77l.41-3.2H13.5V8.56c0-.93.26-1.56 1.59-1.56h1.7V4.14A22.6 22.6 0 0 0 14.31 4c-2.45 0-4.13 1.5-4.13 4.25v2.35H7.4v3.2h2.78V22h3.32z"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="hdr">
+  <div class="wrap hdr__in">
+    <a class="hdr__logo" href="#utama">
+      <img src="https://brorenodeco.com/wp-content/uploads/2024/11/logo_BRO_RENO_DECO-300x209.png" srcset="https://brorenodeco.com/wp-content/uploads/2024/11/logo_BRO_RENO_DECO-300x209.png 300w, https://brorenodeco.com/wp-content/uploads/2024/11/logo_BRO_RENO_DECO.png 599w" sizes="84px" width="599" height="417" alt="BRO RENO &amp; DECO">
+    </a>
+    <nav class="nav-wrap" id="menu" aria-label="Menu utama">
+      <ul class="nav">
+        <li><a href="#utama">Utama</a></li>
+        <li><a href="#produk">Produk Kami</a></li>
+        <li><a href="#gallery">Galeri</a></li>
+        <li><a href="#about">Tentang Kami</a></li>
+      </ul>
+      <a class="btn btn--grad" href="https://wa.me/60148138485?text=Salam%20BRO%20RENO%20%26%20DECO%2C%20saya%20nak%20tanya%20tentang%20servis%20renovasi." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+    </nav>
+    <a class="btn btn--grad btn--sm hdr__cta" href="https://wa.me/60148138485?text=Salam%20BRO%20RENO%20%26%20DECO%2C%20saya%20nak%20tanya%20tentang%20servis%20renovasi." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Buka menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="utama" aria-labelledby="hero-title">
+    <div class="wrap hero__grid">
+      <div class="hero__copy">
+        <h1 id="hero-title">Bina Rumah Impian Anda</h1>
+        <p class="hero__lead">Antara servis dan perkhidmatan kami:</p>
+        <ul class="checks">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Membina rumah atas tanah sendiri</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Extend dapur &amp; ruang bilik</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Melukis drawing plan &amp; lukisan 3D</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Renovasi rumah &amp; bangunan</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Baik pulih tandas/bilik tidur</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Dekorasi ruang tamu/bilik rehat</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Kerja welding besi pagar/struktur besi</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Baiki tangki/paip/siling/bumbung bocor</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Naik taraf rumah/tandas</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Pendawaian baru elektrik</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Pemasangan tiles/table top</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Melakukan waterproofing</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Pasang lampu/kipas/plug &amp; suis</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Mengecat rumah/bangunan</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Kerja-kerja simen</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Pemasangan aircond</li>
+        </ul>
+        <div class="hero__cta">
+          <a class="btn btn--grad" href="https://wa.me/60148138485?text=Salam%20BRO%20RENO%20%26%20DECO%2C%20saya%20nak%20tanya%20tentang%20servis%20renovasi." target="_blank" rel="noopener">Hubungi Kami</a>
+          <a class="btn btn--ghost" href="tel:+60148138485"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>014-813 8485</a>
+        </div>
+      </div>
+      <div class="hero__art">
+        <img src="https://brorenodeco.com/wp-content/uploads/2024/11/model-768x509.png" srcset="https://brorenodeco.com/wp-content/uploads/2024/11/model-300x199.png 300w, https://brorenodeco.com/wp-content/uploads/2024/11/model-768x509.png 768w, https://brorenodeco.com/wp-content/uploads/2024/11/model.png 900w" sizes="(min-width: 901px) 520px, 90vw" width="900" height="597" alt="Model rumah 3D di atas pelan lukisan bangunan" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec--dark" id="produk" aria-labelledby="produk-title">
+    <div class="wrap">
+      <header class="sec__head">
+        <h2 class="sec__title" id="produk-title">Produk Kami</h2>
+        <p class="sec__intro">Lampu solar untuk rumah, taman dan jalan. Tanya harga terus melalui WhatsApp.</p>
+      </header>
+      <div class="products">
+        <article class="prod" data-imgs="[[&quot;SOLAR-MULTIFUNCTION-LIGHT-GTL01.jpeg&quot;,1080,1080,[&quot;300x300&quot;,&quot;768x768&quot;,&quot;1024x1024&quot;]]]">
+          <div class="prod__media">
+            <button class="prod__zoom" type="button" aria-label="Besarkan gambar SOLAR MULTIFUNCTION LIGHT"><img src="https://brorenodeco.com/wp-content/uploads/2024/11/SOLAR-MULTIFUNCTION-LIGHT-GTL01-1024x1024.jpeg" srcset="https://brorenodeco.com/wp-content/uploads/2024/11/SOLAR-MULTIFUNCTION-LIGHT-GTL01-300x300.jpeg 300w, https://brorenodeco.com/wp-content/uploads/2024/11/SOLAR-MULTIFUNCTION-LIGHT-GTL01-768x768.jpeg 768w, https://brorenodeco.com/wp-content/uploads/2024/11/SOLAR-MULTIFUNCTION-LIGHT-GTL01-1024x1024.jpeg 1024w, https://brorenodeco.com/wp-content/uploads/2024/11/SOLAR-MULTIFUNCTION-LIGHT-GTL01.jpeg 1080w" sizes="(min-width: 1025px) 276px, (min-width: 681px) 30vw, 46vw" width="1080" height="1080" alt="SOLAR MULTIFUNCTION LIGHT" loading="lazy" decoding="async"></button>
+          </div>
+          <h3 class="prod__name">SOLAR MULTIFUNCTION LIGHT</h3>
+          <a class="btn btn--wa" href="https://wa.me/60148138485?text=Salam%20BRO%20RENO%20%26%20DECO%2C%20saya%20nak%20tanya%20harga%20SOLAR%20MULTIFUNCTION%20LIGHT." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+        </article>
+        <article class="prod" data-imgs="[[&quot;WALL-LIGHT.jpeg&quot;,1080,1080,[&quot;300x300&quot;,&quot;768x768&quot;,&quot;1024x1024&quot;]]]">
+          <div class="prod__media">
+            <button class="prod__zoom" type="button" aria-label="Besarkan gambar WALL LIGHT"><img src="https://brorenodeco.com/wp-content/uploads/2024/11/WALL-LIGHT-1024x1024.jpeg" srcset="https://brorenodeco.com/wp-content/uploads/2024/11/WALL-LIGHT-300x300.jpeg 300w, https://brorenodeco.com/wp-content/uploads/2024/11/WALL-LIGHT-768x768.jpeg 768w, https://brorenodeco.com/wp-content/uploads/2024/11/WALL-LIGHT-1024x1024.jpeg 1024w, https://brorenodeco.com/wp-content/uploads/2024/11/WALL-LIGHT.jpeg 1080w" sizes="(min-width: 1025px) 276px, (min-width: 681px) 30vw, 46vw" width="1080" height="1080" alt="WALL LIGHT" loading="lazy" decoding="async"></button>
+          </div>
+          <h3 class="prod__name">WALL LIGHT</h3>
+          <a class="btn btn--wa" href="https://wa.me/60148138485?text=Salam%20BRO%20RENO%20%26%20DECO%2C%20saya%20nak%20tanya%20harga%20WALL%20LIGHT." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+        </article>
+        <article class="prod" data-imgs="[[&quot;POLE-LIGHT.jpeg&quot;,1080,1080,[&quot;300x300&quot;,&quot;768x768&quot;,&quot;1024x1024&quot;]]]">
+          <div class="prod__media">
+            <button class="prod__zoom" type="button" aria-label="Besarkan gambar POLE LIGHT"><img src="https://brorenodeco.com/wp-content/uploads/2024/11/POLE-LIGHT-1024x1024.jpeg" srcset="https://brorenodeco.com/wp-content/uploads/2024/11/POLE-LIGHT-300x300.jpeg 300w, https://brorenodeco.com/wp-content/uploads/2024/11/POLE-LIGHT-768x768.jpeg 768w, https://brorenodeco.com/wp-content/uploads/2024/11/POLE-LIGHT-1024x1024.jpeg 1024w, https://brorenodeco.com/wp-content/uploads/2024/11/POLE-LIGHT.jpeg 1080w" sizes="(min-width: 1025px) 276px, (min-width: 681px) 30vw, 46vw" width="1080" height="1080" alt="POLE LIGHT" loading="lazy" decoding="async"></button>
+          </div>
+          <h3 class="prod__name">POLE LIGHT</h3>
+          <a class="btn btn--wa" href="https://wa.me/60148138485?text=Salam%20BRO%20RENO%20%26%20DECO%2C%20saya%20nak%20tanya%20harga%20POLE%20LIGHT." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+        </article>
+        <article class="prod" data-imgs="[[&quot;GARDEN-LIGHT-SPIKE.jpeg&quot;,1080,1080,[&quot;300x300&quot;,&quot;768x768&quot;,&quot;1024x1024&quot;]]]">
+          <div class="prod__media">
+            <button class="prod__zoom" type="button" aria-label="Besarkan gambar GARDEN LIGHT SPIKE"><img src="https://brorenodeco.com/wp-content/uploads/2024/11/GARDEN-LIGHT-SPIKE-1024x1024.jpeg" srcset="https://brorenodeco.com/wp-content/uploads/2024/11/GARDEN-LIGHT-SPIKE-300x300.jpeg 300w, https://brorenodeco.com/wp-content/uploads/2024/11/GARDEN-LIGHT-SPIKE-768x768.jpeg 768w, https://brorenodeco.com/wp-content/uploads/2024/11/GARDEN-LIGHT-SPIKE-1024x1024.jpeg 1024w, https://brorenodeco.com/wp-content/uploads/2024/11/GARDEN-LIGHT-SPIKE.jpeg 1080w" sizes="(min-width: 1025px) 276px, (min-width: 681px) 30vw, 46vw" width="1080" height="1080" alt="GARDEN LIGHT SPIKE" loading="lazy" decoding="async"></button>
+          </div>
+          <h3 class="prod__name">GARDEN LIGHT SPIKE</h3>
+          <a class="btn btn--wa" href="https://wa.me/60148138485?text=Salam%20BRO%20RENO%20%26%20DECO%2C%20saya%20nak%20tanya%20harga%20GARDEN%20LIGHT%20SPIKE." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+        </article>
+        <article class="prod" data-imgs="[[&quot;SOLAR-GARDEN-LIGHT.jpeg&quot;,1080,966,[&quot;300x268&quot;,&quot;768x687&quot;,&quot;1024x916&quot;]]]">
+          <div class="prod__media">
+            <button class="prod__zoom" type="button" aria-label="Besarkan gambar SOLAR GARDEN LIGHT"><img src="https://brorenodeco.com/wp-content/uploads/2024/11/SOLAR-GARDEN-LIGHT-1024x916.jpeg" srcset="https://brorenodeco.com/wp-content/uploads/2024/11/SOLAR-GARDEN-LIGHT-300x268.jpeg 300w, https://brorenodeco.com/wp-content/uploads/2024/11/SOLAR-GARDEN-LIGHT-768x687.jpeg 768w, https://brorenodeco.com/wp-content/uploads/2024/11/SOLAR-GARDEN-LIGHT-1024x916.jpeg 1024w, https://brorenodeco.com/wp-content/uploads/2024/11/SOLAR-GARDEN-LIGHT.jpeg 1080w" sizes="(min-width: 1025px) 276px, (min-width: 681px) 30vw, 46vw" width="1080" height="966" alt="SOLAR GARDEN LIGHT" loading="lazy" decoding="async"></button>
+          </div>
+          <h3 class="prod__name">SOLAR GARDEN LIGHT</h3>
+          <a class="btn btn--wa" href="https://wa.me/60148138485?text=Salam%20BRO%20RENO%20%26%20DECO%2C%20saya%20nak%20tanya%20harga%20SOLAR%20GARDEN%20LIGHT." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+        </article>
+        <article class="prod" data-imgs="[[&quot;STREET-LIGHT-SOLAR-.jpeg&quot;,1080,981,[&quot;300x273&quot;,&quot;768x698&quot;,&quot;1024x930&quot;]]]">
+          <div class="prod__media">
+            <button class="prod__zoom" type="button" aria-label="Besarkan gambar STREET LIGHT SOLAR"><img src="https://brorenodeco.com/wp-content/uploads/2024/11/STREET-LIGHT-SOLAR--1024x930.jpeg" srcset="https://brorenodeco.com/wp-content/uploads/2024/11/STREET-LIGHT-SOLAR--300x273.jpeg 300w, https://brorenodeco.com/wp-content/uploads/2024/11/STREET-LIGHT-SOLAR--768x698.jpeg 768w, https://brorenodeco.com/wp-content/uploads/2024/11/STREET-LIGHT-SOLAR--1024x930.jpeg 1024w, https://brorenodeco.com/wp-content/uploads/2024/11/STREET-LIGHT-SOLAR-.jpeg 1080w" sizes="(min-width: 1025px) 276px, (min-width: 681px) 30vw, 46vw" width="1080" height="981" alt="STREET LIGHT SOLAR" loading="lazy" decoding="async"></button>
+          </div>
+          <h3 class="prod__name">STREET LIGHT SOLAR</h3>
+          <a class="btn btn--wa" href="https://wa.me/60148138485?text=Salam%20BRO%20RENO%20%26%20DECO%2C%20saya%20nak%20tanya%20harga%20STREET%20LIGHT%20SOLAR." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+        </article>
+        <article class="prod" data-imgs="[[&quot;SPORT-LIGHT-SOLAR-.jpeg&quot;,1079,987,[&quot;300x274&quot;,&quot;768x703&quot;,&quot;1024x937&quot;]]]">
+          <div class="prod__media">
+            <button class="prod__zoom" type="button" aria-label="Besarkan gambar SPORT LIGHT SOLAR"><img src="https://brorenodeco.com/wp-content/uploads/2024/11/SPORT-LIGHT-SOLAR--1024x937.jpeg" srcset="https://brorenodeco.com/wp-content/uploads/2024/11/SPORT-LIGHT-SOLAR--300x274.jpeg 300w, https://brorenodeco.com/wp-content/uploads/2024/11/SPORT-LIGHT-SOLAR--768x703.jpeg 768w, https://brorenodeco.com/wp-content/uploads/2024/11/SPORT-LIGHT-SOLAR--1024x937.jpeg 1024w, https://brorenodeco.com/wp-content/uploads/2024/11/SPORT-LIGHT-SOLAR-.jpeg 1079w" sizes="(min-width: 1025px) 276px, (min-width: 681px) 30vw, 46vw" width="1079" height="987" alt="SPORT LIGHT SOLAR" loading="lazy" decoding="async"></button>
+          </div>
+          <h3 class="prod__name">SPORT LIGHT SOLAR</h3>
+          <a class="btn btn--wa" href="https://wa.me/60148138485?text=Salam%20BRO%20RENO%20%26%20DECO%2C%20saya%20nak%20tanya%20harga%20SPORT%20LIGHT%20SOLAR." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+        </article>
+        <article class="prod" data-imgs="[[&quot;SOLAR-STREET-LIGHT.jpeg&quot;,496,392,[&quot;300x237&quot;]]]">
+          <div class="prod__media">
+            <button class="prod__zoom" type="button" aria-label="Besarkan gambar SOLAR STREET LIGHT WITH POLE"><img src="https://brorenodeco.com/wp-content/uploads/2024/11/SOLAR-STREET-LIGHT-300x237.jpeg" srcset="https://brorenodeco.com/wp-content/uploads/2024/11/SOLAR-STREET-LIGHT-300x237.jpeg 300w, https://brorenodeco.com/wp-content/uploads/2024/11/SOLAR-STREET-LIGHT.jpeg 496w" sizes="(min-width: 1025px) 276px, (min-width: 681px) 30vw, 46vw" width="496" height="392" alt="SOLAR STREET LIGHT WITH POLE" loading="lazy" decoding="async"></button>
+          </div>
+          <h3 class="prod__name">SOLAR STREET LIGHT WITH POLE</h3>
+          <a class="btn btn--wa" href="https://wa.me/60148138485?text=Salam%20BRO%20RENO%20%26%20DECO%2C%20saya%20nak%20tanya%20harga%20SOLAR%20STREET%20LIGHT%20WITH%20POLE." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+        </article>
+        <article class="prod" data-imgs="[[&quot;SOLAR-STREET-LIGHT-SKRU-2.jpeg&quot;,500,500,[&quot;300x300&quot;]],[&quot;SOLAR-STREET-LIGHT-SKRU.jpeg&quot;,500,500,[&quot;300x300&quot;]]]">
+          <div class="prod__media">
+            <button class="prod__zoom" type="button" aria-label="Besarkan gambar SOLAR STREET LIGHT SKRU"><img src="https://brorenodeco.com/wp-content/uploads/2024/11/SOLAR-STREET-LIGHT-SKRU-2-300x300.jpeg" srcset="https://brorenodeco.com/wp-content/uploads/2024/11/SOLAR-STREET-LIGHT-SKRU-2-300x300.jpeg 300w, https://brorenodeco.com/wp-content/uploads/2024/11/SOLAR-STREET-LIGHT-SKRU-2.jpeg 500w" sizes="(min-width: 1025px) 276px, (min-width: 681px) 30vw, 46vw" width="500" height="500" alt="SOLAR STREET LIGHT SKRU" loading="lazy" decoding="async"></button>
+            <div class="prod__dots" role="group" aria-label="Pilih gambar SOLAR STREET LIGHT SKRU"><button type="button" aria-label="Gambar 1" aria-current="true"></button><button type="button" aria-label="Gambar 2" aria-current="false"></button></div>
+          </div>
+          <h3 class="prod__name">SOLAR STREET LIGHT SKRU</h3>
+          <a class="btn btn--wa" href="https://wa.me/60148138485?text=Salam%20BRO%20RENO%20%26%20DECO%2C%20saya%20nak%20tanya%20harga%20SOLAR%20STREET%20LIGHT%20SKRU." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+        </article>
+        <article class="prod" data-imgs="[[&quot;PORTABLE-SOLAR-LIGHT-2.jpeg&quot;,1080,988,[&quot;300x274&quot;,&quot;768x703&quot;,&quot;1024x937&quot;]],[&quot;PORTABLE-SOLAR-LIGHT.jpeg&quot;,1080,989,[&quot;300x275&quot;,&quot;768x703&quot;,&quot;1024x938&quot;]],[&quot;995f1931-4f11-4fd2-99ff-dfa9eca4dcc1.jpeg&quot;,500,500,[&quot;300x300&quot;]]]">
+          <div class="prod__media">
+            <button class="prod__zoom" type="button" aria-label="Besarkan gambar PORTABLE SOLAR LIGHT"><img src="https://brorenodeco.com/wp-content/uploads/2024/11/PORTABLE-SOLAR-LIGHT-2-1024x937.jpeg" srcset="https://brorenodeco.com/wp-content/uploads/2024/11/PORTABLE-SOLAR-LIGHT-2-300x274.jpeg 300w, https://brorenodeco.com/wp-content/uploads/2024/11/PORTABLE-SOLAR-LIGHT-2-768x703.jpeg 768w, https://brorenodeco.com/wp-content/uploads/2024/11/PORTABLE-SOLAR-LIGHT-2-1024x937.jpeg 1024w, https://brorenodeco.com/wp-content/uploads/2024/11/PORTABLE-SOLAR-LIGHT-2.jpeg 1080w" sizes="(min-width: 1025px) 276px, (min-width: 681px) 30vw, 46vw" width="1080" height="988" alt="PORTABLE SOLAR LIGHT" loading="lazy" decoding="async"></button>
+            <div class="prod__dots" role="group" aria-label="Pilih gambar PORTABLE SOLAR LIGHT"><button type="button" aria-label="Gambar 1" aria-current="true"></button><button type="button" aria-label="Gambar 2" aria-current="false"></button><button type="button" aria-label="Gambar 3" aria-current="false"></button></div>
+          </div>
+          <h3 class="prod__name">PORTABLE SOLAR LIGHT</h3>
+          <a class="btn btn--wa" href="https://wa.me/60148138485?text=Salam%20BRO%20RENO%20%26%20DECO%2C%20saya%20nak%20tanya%20harga%20PORTABLE%20SOLAR%20LIGHT." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+        </article>
+        <article class="prod" data-imgs="[[&quot;SOLAR-GATE-LIGHT-3.jpeg&quot;,452,358,[&quot;300x238&quot;]],[&quot;SOLAR-GATE-LIGHT-2.jpeg&quot;,448,372,[&quot;300x249&quot;]],[&quot;SOLAR-GATE-LIGHT.jpeg&quot;,747,807,[&quot;278x300&quot;]]]">
+          <div class="prod__media">
+            <button class="prod__zoom" type="button" aria-label="Besarkan gambar SOLAR GATE LIGHT"><img src="https://brorenodeco.com/wp-content/uploads/2024/11/SOLAR-GATE-LIGHT-3-300x238.jpeg" srcset="https://brorenodeco.com/wp-content/uploads/2024/11/SOLAR-GATE-LIGHT-3-300x238.jpeg 300w, https://brorenodeco.com/wp-content/uploads/2024/11/SOLAR-GATE-LIGHT-3.jpeg 452w" sizes="(min-width: 1025px) 276px, (min-width: 681px) 30vw, 46vw" width="452" height="358" alt="SOLAR GATE LIGHT" loading="lazy" decoding="async"></button>
+            <div class="prod__dots" role="group" aria-label="Pilih gambar SOLAR GATE LIGHT"><button type="button" aria-label="Gambar 1" aria-current="true"></button><button type="button" aria-label="Gambar 2" aria-current="false"></button><button type="button" aria-label="Gambar 3" aria-current="false"></button></div>
+          </div>
+          <h3 class="prod__name">SOLAR GATE LIGHT</h3>
+          <a class="btn btn--wa" href="https://wa.me/60148138485?text=Salam%20BRO%20RENO%20%26%20DECO%2C%20saya%20nak%20tanya%20harga%20SOLAR%20GATE%20LIGHT." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec--light" id="gallery" aria-labelledby="galeri-title">
+    <div class="wrap">
+      <header class="sec__head">
+        <h2 class="sec__title" id="galeri-title">Galeri</h2>
+      </header>
+      <div class="tabs" id="galTabs" role="group" aria-label="Kategori galeri"></div>
+      <div class="gal" id="galGrid"></div>
+      <div class="area">
+        <h3 class="area__title"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Kawasan perkhidmatan kami</h3>
+        <ul class="chips">
+          <li>Shah Alam</li>
+          <li>Bukit Jelutong</li>
+          <li>Subang Bestari</li>
+          <li>Kg Melayu Subang</li>
+          <li>Puncak Alam</li>
+          <li>Saujana Utama</li>
+          <li>Sungai Buloh</li>
+          <li>Kapar</li>
+          <li>Elmina</li>
+          <li>Jeram</li>
+          <li>Meru</li>
+          <li>Bukit Raja</li>
+          <li>Bukit Cherakah</li>
+          <li>Rawang</li>
+          <li>Klang</li>
+        </ul>
+        <p class="area__note">Dan kawasan lain di sekitarnya.</p>
+        <a class="btn btn--grad" id="galCta" href="https://wa.me/60148138485?text=Salam%20BRO%20RENO%20%26%20DECO%2C%20saya%20nak%20tanya%20tentang%20servis%20renovasi." target="_blank" rel="noopener">Hubungi Kami</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec--dark" id="about" aria-labelledby="about-title">
+    <div class="wrap about">
+      <div class="about__text">
+        <h2 class="sec__title" id="about-title">Tentang Kami</h2>
+        <p>Di <strong>BRO RENO &amp; DECO</strong>, kami komited untuk menyediakan perkhidmatan pembinaan rumah, renovasi ruang kerja, dan dekorasi rumah yang berkualiti tinggi. Kami percaya bahawa setiap ruang harus mencerminkan impian dan keperluan pemiliknya, dan kami di sini untuk merealisasikan impian tersebut dengan hasil kerja yang teliti dan profesional.</p>
+        <p>Dengan kepakaran dalam kerja baik pulih dan renovasi bangunan, kami memastikan setiap projek dijalankan dengan teliti demi keselesaan dan kepuasan pelanggan. Sama ada anda ingin mencipta suasana baru di ruang kerja atau memberi nafas segar kepada kediaman anda, kami siap membantu anda mencapai visi yang diimpikan.</p>
+        <p>Percayakan <strong>BRO RENO &amp; DECO</strong> untuk memberikan sentuhan transformasi kepada ruang anda dengan hasil kerja yang berkualiti dan penuh dedikasi.</p>
+      </div>
+      <div class="about__img">
+        <img src="https://brorenodeco.com/wp-content/uploads/2024/11/Reno-Hero-Poster-Collection-768x768.jpg" srcset="https://brorenodeco.com/wp-content/uploads/2024/11/Reno-Hero-Poster-Collection-300x300.jpg 300w, https://brorenodeco.com/wp-content/uploads/2024/11/Reno-Hero-Poster-Collection-768x768.jpg 768w, https://brorenodeco.com/wp-content/uploads/2024/11/Reno-Hero-Poster-Collection-1024x1024.jpg 1024w, https://brorenodeco.com/wp-content/uploads/2024/11/Reno-Hero-Poster-Collection.jpg 1080w" sizes="(min-width: 901px) 480px, 92vw" width="1080" height="1080" alt="Koleksi gambar hasil kerja BRO RENO &amp; DECO" loading="lazy" decoding="async">
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="ftr">
+    <div class="wrap ftr__grid">
+      <a class="ftr__logo" href="#utama">
+        <img src="https://brorenodeco.com/wp-content/uploads/2024/11/logo_BRO_RENO_DECO-300x209.png" srcset="https://brorenodeco.com/wp-content/uploads/2024/11/logo_BRO_RENO_DECO-300x209.png 300w, https://brorenodeco.com/wp-content/uploads/2024/11/logo_BRO_RENO_DECO.png 599w" sizes="132px" width="599" height="417" alt="BRO RENO &amp; DECO" loading="lazy">
+      </a>
+      <div>
+        <h2 class="ftr__title">Alamat</h2>
+        <ul class="ftr__list">
+          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Jalan+Tembusu%2C+Kampung+Melayu+Subang%2C+U5+Shah+Alam" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Jalan Tembusu, Kampung Melayu Subang, U5 Shah Alam</a></li>
+          <li><a href="tel:+60148138485"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>014-813 8485</a></li>
+          <li><a href="https://wa.me/60148138485?text=Salam%20BRO%20RENO%20%26%20DECO%2C%20saya%20nak%20tanya%20tentang%20servis%20renovasi." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="ftr__title">Media sosial</h2>
+        <ul class="ftr__list">
+          <li><a href="https://www.tiktok.com/@bro.renodeco" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-tiktok"/></svg>TikTok</a></li>
+          <li><a href="https://www.facebook.com/Brorenonpaint" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-fb"/></svg>Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="bar"><div class="wrap"><p>Copyright © BRO RENO &amp; DECO. All Rights Reserved.</p></div></div>
+</footer>
+
+<div class="fab">
+  <a class="fab__call" href="tel:+60148138485" aria-label="Telefon 014-813 8485"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></a>
+  <a class="fab__wa" href="https://wa.me/60148138485?text=Salam%20BRO%20RENO%20%26%20DECO%2C%20saya%20nak%20tanya%20tentang%20servis%20renovasi." target="_blank" rel="noopener" aria-label="WhatsApp BRO RENO &amp; DECO"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg></a>
+</div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Paparan gambar" hidden>
+  <button class="lb__btn lb__close" type="button" aria-label="Tutup"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+  <button class="lb__btn lb__prev" type="button" aria-label="Gambar sebelumnya"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg></button>
+  <figure class="lb__fig"><img class="lb__img" alt=""><figcaption class="lb__cap"></figcaption></figure>
+  <button class="lb__btn lb__next" type="button" aria-label="Gambar seterusnya"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+</div>
+
+<script>
+(() => {
+  'use strict';
+  const UP = 'https://brorenodeco.com/wp-content/uploads/2024/11/';
+  const WA = '60148138485';
+  const waLink = msg => 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg);
+
+  // Saiz gambar yang WordPress jana: [lebar, tinggi, [saiz lain]]
+  const PRE = {
+    S: [1280, 1280, ['300x300', '768x768', '1024x1024']],
+    Q: [960, 1280, ['225x300', '768x1024']],
+    T: [1080, 1440, ['225x300', '768x1024']],
+    L: [1280, 960, ['300x225', '768x576', '1024x768']],
+    M: [1080, 810, ['300x225', '768x576', '1024x768']],
+    D: [1080, 785, ['300x218', '768x558', '1024x744']],
+    W: [720, 1280, ['169x300', '576x1024']],
+    K: [964, 1280, ['226x300', '768x1020', '771x1024']]
+  };
+  const norm = e => typeof e[1] === 'string'
+    ? { f: e[0], w: PRE[e[1]][0], h: PRE[e[1]][1], s: PRE[e[1]][2] }
+    : { f: e[0], w: e[1], h: e[2], s: e[3] };
+  const url = (f, z) => {
+    if (!z) return UP + f;
+    const i = f.lastIndexOf('.');
+    return UP + f.slice(0, i) + '-' + z + f.slice(i);
+  };
+  const srcset = im => im.s.map(z => url(im.f, z) + ' ' + parseInt(z, 10) + 'w')
+    .concat(url(im.f) + ' ' + im.w + 'w').join(', ');
+
+  // Galeri: [nama kategori, [[fail, saiz] ...]]
+  const GALLERY = [
+    ["Drawing plan 3D", [
+      ["Bro-reno-Drawing-plan-3D-08.jpeg", 1080, 607, ["300x169", "768x432", "1024x576"]],
+      ["Bro-reno-Drawing-plan-3D-07.jpeg", 1080, 607, ["300x169", "768x432", "1024x576"]],
+      ["Bro-reno-Drawing-plan-3D-06.jpeg", 800, 600, ["300x225", "768x576"]],
+      ["Bro-reno-Drawing-plan-3D-05.jpeg", "D"],
+      ["Bro-reno-Drawing-plan-3D-04.jpeg", 1080, 676, ["300x188", "768x481", "1024x641"]],
+      ["Bro-reno-Drawing-plan-3D-03.jpeg", "D"],
+      ["Bro-reno-Drawing-plan-3D-02.jpeg", "D"],
+      ["Bro-reno-Drawing-plan-3D-01.jpeg", "D"]
+    ]],
+    ["Interior design (fluted wall TV)", [
+      ["fluted-wall-01.jpeg", 810, 1080, ["225x300", "768x1024"]],
+      ["fluted-wall-06.jpeg", 564, 564, ["300x300"]],
+      ["fluted-wall-05.jpeg", 1080, 764, ["300x212", "768x543", "1024x724"]],
+      ["fluted-wall-04.jpeg", "M"],
+      ["fluted-wall-03.jpeg", 810, 1080, ["225x300", "768x1024"]],
+      ["fluted-wall-02.jpeg", 1080, 804, ["300x223", "768x572", "1024x762"]],
+      ["Interior-design-fluted-wall-tv-03.jpeg", 744, 992, ["225x300"]],
+      ["Interior-design-fluted-wall-tv-02.jpeg", 1080, 1080, ["300x300", "768x768", "1024x1024"]],
+      ["Interior-design-fluted-wall-tv-01.jpeg", 744, 992, ["225x300"]]
+    ]],
+    ["Membina rumah atas tanah sendiri", [
+      ["bro-reno-deco-48-1.jpeg", "S"],
+      ["bro-reno-deco-47-1.jpeg", "S"],
+      ["bro-reno-deco-46.jpeg", "S"],
+      ["bro-reno-deco-45.jpeg", "S"],
+      ["bro-reno-deco-44.jpeg", "S"],
+      ["bro-reno-deco-43.jpeg", "S"],
+      ["bro-reno-deco-42.jpeg", "S"],
+      ["bro-reno-deco-41.jpeg", "S"],
+      ["bro-reno-deco-40.jpeg", "S"],
+      ["bro-reno-deco-39.jpeg", "S"],
+      ["bro-reno-deco-38.jpeg", "S"],
+      ["bro-reno-deco-37.jpeg", "S"],
+      ["bro-reno-deco-36.jpeg", "S"],
+      ["bro-reno-deco-35.jpeg", "S"],
+      ["bro-reno-deco-33.jpeg", "S"],
+      ["bro-reno-bina-rumah-01.jpeg", "L"],
+      ["bro-reno-bina-rumah-04.jpeg", "Q"],
+      ["bro-reno-bina-rumah-03.jpeg", "Q"],
+      ["bro-reno-bina-rumah-02.jpeg", "Q"],
+      ["bro-reno-bina-rumah-07.jpeg", "Q"]
+    ]],
+    ["Renovasi rumah & bangunan", [
+      ["bro-reno-deco-28-1.jpeg", "S"],
+      ["bro-reno-deco-29-1.jpeg", "W"],
+      ["bro-reno-deco-31.jpeg", "S"],
+      ["bro-reno-deco-30.jpeg", "W"],
+      ["bro-reno-deco-32.jpeg", "S"],
+      ["bro-reno-renovasi-rumah-07.jpeg", "L"],
+      ["bro-reno-renovasi-rumah-06.jpeg", "Q"],
+      ["bro-reno-renovasi-rumah-05.jpeg", "Q"],
+      ["bro-reno-renovasi-rumah-04.jpeg", "Q"],
+      ["bro-reno-renovasi-rumah-03.jpeg", "Q"],
+      ["bro-reno-renovasi-rumah-02.jpeg", "Q"],
+      ["bro-reno-renovasi-rumah-01.jpeg", "Q"]
+    ]],
+    ["Extend dapur & ruang bilik", [
+      ["bro-reno-deco-17.jpeg", "S"],
+      ["bro-reno-deco-16.jpeg", "S"],
+      ["bro-reno-deco-15.jpeg", "S"],
+      ["bro-reno-deco-14.jpeg", "S"],
+      ["bro-reno-deco-12.jpeg", "S"],
+      ["bro-reno-deco-11.jpeg", "S"],
+      ["bro-reno-extension-rumah-02.jpeg", "W"],
+      ["bro-reno-extension-rumah-01.jpeg", "Q"],
+      ["bro-reno-extension-dapur-02.jpeg", 1080, 811, ["300x225", "768x577", "1024x769"]],
+      ["bro-reno-extension-dapur-01.jpeg", "Q"]
+    ]],
+    ["Kabinet stor & table top", [
+      ["bro-reno-kabinet-dapur-01.jpeg", "K"],
+      ["bro-reno-bina-rumah-06.jpeg", "T"],
+      ["bro-reno-bina-rumah-05.jpeg", "M"],
+      ["bro-reno-table-top-01.jpeg", "T"],
+      ["bro-reno-kabinet-stor-01.jpeg", "K"]
+    ]],
+    ["Pendawaian baru & wiring lampu kipas", [
+      ["bro-reno-pendawaian-baru-01.jpeg", "M"],
+      ["bro-reno-wiring-lampu-kipas-07.jpeg", "M"],
+      ["bro-reno-wiring-lampu-kipas-06.jpeg", "M"],
+      ["bro-reno-wiring-lampu-kipas-05.jpeg", "M"],
+      ["bro-reno-wiring-lampu-kipas-04.jpeg", "M"],
+      ["bro-reno-wiring-lampu-kipas-03.jpeg", "M"],
+      ["bro-reno-wiring-lampu-kipas-02.jpeg", 700, 525, ["300x225"]],
+      ["bro-reno-wiring-lampu-kipas-01.jpeg", 809, 681, ["300x253", "768x646"]],
+      ["bro-reno-deco-26.jpeg", "Q"],
+      ["bro-reno-deco-27.jpeg", "Q"]
+    ]],
+    ["Pasang aircond & plug", [
+      ["bro-reno-pasang-aircond-plug-04.jpeg", 1080, 872, ["300x242", "768x620", "1024x827"]],
+      ["bro-reno-pasang-aircond-plug-01.jpeg", "T"],
+      ["bro-reno-pasang-aircond-plug-05.jpeg", "M"],
+      ["bro-reno-pasang-aircond-plug-03.jpeg", "T"],
+      ["bro-reno-pasang-aircond-plug-06.jpeg", "T"]
+    ]],
+    ["Pasang & baiki tiles", [
+      ["bro-reno-pasang-tiles-rumah-01.jpeg", "Q"],
+      ["bro-reno-baiki-tiles-rumah-01.jpeg", "T"],
+      ["bro-reno-pasang-tiles-rumah-03.jpeg", "Q"],
+      ["bro-reno-pasang-tiles-rumah-02.jpeg", "Q"]
+    ]],
+    ["Baiki tangki/paip/siling/bumbung bocor", [
+      ["bro-reno-deco-14.jpeg", "S"],
+      ["bro-reno-deco-49.jpeg", "S"],
+      ["bro-reno-baiki-paip-01.jpeg", "Q"],
+      ["bro-reno-deco-01.jpeg", "Q"],
+      ["bro-reno-deco-02.jpeg", "Q"],
+      ["bro-reno-baiki-atap-bocor-02.jpeg", "Q"],
+      ["bro-reno-baiki-atap-bocor-01.jpeg", "Q"]
+    ]],
+    ["Kerja welding besi pagar/struktur besi", [
+      ["bro-reno-deco-20.jpeg", "Q"],
+      ["bro-reno-deco-21.jpeg", "Q"],
+      ["bro-reno-deco-06.jpeg", "S"],
+      ["bro-reno-deco-09.jpeg", "S"],
+      ["bro-reno-welding-besi-pagar-03.jpeg", 558, 992, ["169x300"]],
+      ["bro-reno-welding-besi-pagar-02.jpeg", 540, 960, ["169x300"]],
+      ["bro-reno-welding-besi-pagar-01.jpeg", 558, 992, ["169x300"]],
+      ["bro-reno-pasang-pintu-pagar-01.jpeg", "Q"],
+      ["bro-reno-pasang-tingkap-01.jpeg", "Q"]
+    ]],
+    ["Landskap", [
+      ["bro-reno-landskap-01.jpeg", "L"],
+      ["bro-reno-deco-04.jpeg", "Q"],
+      ["bro-reno-deco-05.jpeg", "L"],
+      ["bro-reno-deco-07.jpeg", "L"],
+      ["bro-reno-deco-08.jpeg", "L"]
+    ]]
+  ];
+
+  /* Header: bayang bila scroll, menu telefon, penanda seksyen aktif */
+  const hdr = document.querySelector('.hdr');
+  const toggle = hdr.querySelector('.nav-toggle');
+  const onScroll = () => hdr.classList.toggle('is-scrolled', window.scrollY > 8);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  const setMenu = open => {
+    hdr.classList.toggle('is-open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.setAttribute('aria-label', open ? 'Tutup menu' : 'Buka menu');
+  };
+  toggle.addEventListener('click', () => setMenu(!hdr.classList.contains('is-open')));
+  hdr.querySelectorAll('.nav-wrap a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+
+  const navLinks = [...hdr.querySelectorAll('.nav a')];
+  const byId = new Map(navLinks.map(a => [a.getAttribute('href').slice(1), a]));
+  if ('IntersectionObserver' in window) {
+    const spy = new IntersectionObserver(entries => {
+      entries.forEach(en => {
+        if (!en.isIntersecting) return;
+        navLinks.forEach(a => a.removeAttribute('aria-current'));
+        const link = byId.get(en.target.id);
+        if (link) link.setAttribute('aria-current', 'true');
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    byId.forEach((_, id) => { const s = document.getElementById(id); if (s) spy.observe(s); });
+  }
+
+  /* Lightbox */
+  const lb = document.getElementById('lb');
+  const lbImg = lb.querySelector('.lb__img');
+  const lbCap = lb.querySelector('.lb__cap');
+  const lbPrev = lb.querySelector('.lb__prev');
+  const lbNext = lb.querySelector('.lb__next');
+  const lbClose = lb.querySelector('.lb__close');
+  const LB_SIZES = '(min-width: 1100px) 1100px, 100vw';
+  let list = [], idx = 0, label = '', lastFocus = null;
+
+  const show = i => {
+    idx = (i + list.length) % list.length;
+    const im = list[idx];
+    lbImg.removeAttribute('srcset');
+    lbImg.width = im.w;
+    lbImg.height = im.h;
+    lbImg.sizes = LB_SIZES;
+    lbImg.srcset = srcset(im);
+    lbImg.src = url(im.f);
+    lbImg.alt = label + ', gambar ' + (idx + 1) + ' daripada ' + list.length;
+    lbCap.textContent = list.length > 1 ? label + ' (' + (idx + 1) + '/' + list.length + ')' : label;
+    lbPrev.hidden = lbNext.hidden = list.length < 2;
+    [idx + 1, idx - 1].forEach(j => {
+      if (list.length < 2) return;
+      const n = list[(j + list.length) % list.length];
+      const pre = new Image();
+      pre.sizes = LB_SIZES;
+      pre.srcset = srcset(n);
+      pre.src = url(n.f);
+    });
+  };
+  const openLb = (items, i, lab) => {
+    list = items; label = lab; lastFocus = document.activeElement;
+    lb.hidden = false;
+    document.body.classList.add('lb-open');
+    show(i);
+    lbClose.focus();
+  };
+  const closeLb = () => {
+    lb.hidden = true;
+    document.body.classList.remove('lb-open');
+    if (lastFocus) lastFocus.focus();
+  };
+  lbClose.addEventListener('click', closeLb);
+  lbPrev.addEventListener('click', () => show(idx - 1));
+  lbNext.addEventListener('click', () => show(idx + 1));
+  lb.addEventListener('click', e => { if (e.target === lb || e.target === lb.querySelector('.lb__fig')) closeLb(); });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && hdr.classList.contains('is-open')) setMenu(false);
+    if (lb.hidden) return;
+    if (e.key === 'Escape') closeLb();
+    else if (e.key === 'ArrowRight' && list.length > 1) show(idx + 1);
+    else if (e.key === 'ArrowLeft' && list.length > 1) show(idx - 1);
+    else if (e.key === 'Tab') {
+      const f = [...lb.querySelectorAll('button')].filter(b => !b.hidden);
+      const first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+  let touchX = null;
+  lb.addEventListener('touchstart', e => { touchX = e.touches[0].clientX; }, { passive: true });
+  lb.addEventListener('touchend', e => {
+    if (touchX === null) return;
+    const dx = e.changedTouches[0].clientX - touchX;
+    touchX = null;
+    if (Math.abs(dx) > 40 && list.length > 1) show(idx + (dx < 0 ? 1 : -1));
+  });
+
+  /* Produk: tukar gambar & buka lightbox */
+  document.querySelectorAll('.prod').forEach(card => {
+    const imgs = JSON.parse(card.dataset.imgs).map(norm);
+    const name = card.querySelector('.prod__name').textContent.trim();
+    const img = card.querySelector('.prod__zoom img');
+    const dots = [...card.querySelectorAll('.prod__dots button')];
+    let cur = 0;
+    card.querySelector('.prod__zoom').addEventListener('click', () => openLb(imgs, cur, name));
+    dots.forEach((d, i) => d.addEventListener('click', () => {
+      cur = i;
+      const im = imgs[i];
+      img.removeAttribute('srcset');
+      img.width = im.w;
+      img.height = im.h;
+      img.srcset = srcset(im);
+      img.src = url(im.f, im.s[im.s.length - 1]);
+      dots.forEach((x, j) => x.setAttribute('aria-current', String(i === j)));
+    }));
+  });
+
+  /* Galeri */
+  const tabs = document.getElementById('galTabs');
+  const grid = document.getElementById('galGrid');
+  const galCta = document.getElementById('galCta');
+  const render = c => {
+    const [cat, raw] = GALLERY[c];
+    const items = raw.map(norm);
+    [...tabs.children].forEach((t, i) => t.setAttribute('aria-pressed', String(i === c)));
+    const frag = document.createDocumentFragment();
+    items.forEach((im, i) => {
+      const ar = im.w / im.h;
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'gal__item';
+      b.style.setProperty('--ar', ar.toFixed(4));
+      b.setAttribute('aria-label', 'Besarkan gambar ' + (i + 1) + ': ' + cat);
+      const img = document.createElement('img');
+      img.loading = 'lazy';
+      img.decoding = 'async';
+      img.width = im.w;
+      img.height = im.h;
+      img.alt = cat + ', gambar ' + (i + 1);
+      img.sizes = '(min-width: 1025px) ' + Math.round(300 * ar) + 'px, (min-width: 681px) ' + Math.round(230 * ar) + 'px, ' + Math.round(160 * ar) + 'px';
+      img.srcset = srcset(im);
+      img.src = url(im.f, im.s[0]);
+      b.append(img);
+      b.addEventListener('click', () => openLb(items, i, cat));
+      frag.append(b);
+    });
+    grid.replaceChildren(frag);
+    galCta.href = waLink('Salam BRO RENO & DECO, saya nak tanya tentang servis ' + cat.toLowerCase() + '.');
+  };
+  GALLERY.forEach(([cat], i) => {
+    const t = document.createElement('button');
+    t.type = 'button';
+    t.className = 'tab';
+    t.textContent = cat;
+    t.setAttribute('aria-pressed', 'false');
+    t.addEventListener('click', () => {
+      render(i);
+      t.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+    });
+    tabs.append(t);
+  });
+  render(0);
+})();
+</script>
+</body>
+</html>
