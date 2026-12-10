@@ -19,7 +19,8 @@
 <meta property="og:title" content="Rumah Lama, Wajah Baharu! | MakeoverRumah.com"/>
 <meta property="og:description" content="Makeover rumah kemas, moden &amp; selesa oleh BRO RENO &amp; DECO, Shah Alam."/>
 <meta property="og:image" content="https://wsrv.nl/?url=brorenodeco.com/wp-content/uploads/2024/11/Bro-reno-Drawing-plan-3D-07.jpeg&amp;w=1024&amp;we&amp;output=webp&amp;q=74"/>
-<link rel="icon" href="https://wsrv.nl/?url=brorenodeco.com/wp-content/uploads/2024/11/favicon-broreno.jpg&amp;w=300&amp;we&amp;output=webp&amp;q=74"/>
+<link rel="icon" href="https://cdn.jsdelivr.net/gh/syahmiasau/brorenodeco@084c97d6337a41821e5c7b1c15ff0e2b9b4f4e67/media/logo/favicon.png"/>
+<link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/syahmiasau/brorenodeco@084c97d6337a41821e5c7b1c15ff0e2b9b4f4e67/media/logo/favicon.png"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin='anonymous'/>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,600;0,800;1,800&amp;family=Dancing+Script:wght@700&amp;display=swap" rel="stylesheet"/>
@@ -61,10 +62,10 @@ p{margin:0 0 1em}
 section[id]{scroll-margin-top:72px}
 
 /* Bar atas */
-.top{background:var(--dark);color:#fff}
+.top{background:#000;color:#fff}
 .top__in{display:flex;align-items:center;gap:22px;min-height:64px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
-.brand img{width:58px;height:auto}
+.brand img{width:76px;height:auto}
 .brand b{display:block;font-size:17px;font-weight:800;letter-spacing:.01em;line-height:1.1}
 .brand small{display:block;font-size:11.5px;color:var(--gold-2)}
 .badges{display:flex;align-items:center;margin:0;padding:0;list-style:none}
@@ -189,13 +190,14 @@ section[id]{scroll-margin-top:72px}
 .motto{margin:18px 0 0;font-family:var(--f-script);font-size:26px;line-height:1.15;color:var(--gold-d);text-align:center}
 
 /* Footer */
-.ftr{background:var(--dark);color:rgba(255,255,255,.78);font-size:14px}
+.ftr{background:#000;color:rgba(255,255,255,.78);font-size:14px}
 .ftr__in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 28px;padding-block:22px}
 .ftr__links{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0;padding:0;list-style:none}
 .ftr__links a{display:inline-flex;align-items:center;gap:8px;text-decoration:none}
 .ftr__links a:hover{color:#fff}
 .ftr__links .icon{font-size:16px;color:var(--gold)}
 .ftr p{margin:0}
+.ftr__logo img{width:150px;height:auto}
 
 /* Butang terapung */
 .fab{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));z-index:45;display:grid;gap:10px}
@@ -254,7 +256,7 @@ section[id]{scroll-margin-top:72px}
 }
 @media (max-width:560px){
   .top__in{min-height:56px}
-  .brand img{width:46px}
+  .brand img{width:58px}
   .brand b{font-size:15px}
   .brand small{display:none}
   .pill{padding:8px 12px;font-size:14px}
@@ -359,8 +361,8 @@ section[id]{scroll-margin-top:72px}
 <div class="top">
   <div class="wrap top__in">
     <a class="brand" href="#utama">
-      <img src="https://wsrv.nl/?url=brorenodeco.com/wp-content/uploads/2024/11/logo_BRO_RENO_DECO.png&amp;w=300&amp;we&amp;output=webp&amp;q=74" width="599" height="417" alt=""/>
-      <span><b>BRO RENO &amp; DECO</b><small>Kemas, cantik &amp; eksklusif</small></span>
+      <img src="https://cdn.jsdelivr.net/gh/syahmiasau/brorenodeco@084c97d6337a41821e5c7b1c15ff0e2b9b4f4e67/media/logo/emblem.jpg" width="312" height="231" alt=""/>
+      <span><b>BRO RENO &amp; DEKO</b><small>Pakar bina &amp; renovasi</small></span>
     </a>
     <ul class="badges">
       <li><svg class="ico" aria-hidden="true"><use href="#o-shield"/></svg><span>10+ Tahun<br/>Pengalaman</span></li>
@@ -551,12 +553,13 @@ section[id]{scroll-margin-top:72px}
 
 <footer class="ftr">
   <div class="wrap ftr__in">
+    <a href="#utama" class="ftr__logo"><img src="https://cdn.jsdelivr.net/gh/syahmiasau/brorenodeco@084c97d6337a41821e5c7b1c15ff0e2b9b4f4e67/media/logo/logo.jpg" width="640" height="567" alt="BRO RENO &amp; DEKO, pakar bina &amp; renovasi" loading="lazy" decoding="async"/></a>
     <ul class="ftr__links">
       <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Jalan+Tembusu%2C+Kampung+Melayu+Subang%2C+U5+Shah+Alam" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Jalan Tembusu, Kg Melayu Subang, U5 Shah Alam</a></li>
       <li><a href="https://www.tiktok.com/@bro.renodeco" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-tiktok"/></svg>TikTok</a></li>
       <li><a href="https://www.facebook.com/Brorenonpaint" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-fb"/></svg>Facebook</a></li>
     </ul>
-    <p>© BRO RENO &amp; DECO. Hak cipta terpelihara.</p>
+    <p>© BRO RENO &amp; DEKO. Hak cipta terpelihara.</p>
   </div>
 </footer>
 
