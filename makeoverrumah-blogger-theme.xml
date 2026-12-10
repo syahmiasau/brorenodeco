@@ -284,6 +284,21 @@ section[id]{scroll-margin-top:72px}
   .ftr__in{padding-right:76px}
 }
 
+/* Event hall */
+.event{background:#000;color:#fff}
+.event__in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,4vw,56px);align-items:center}
+.event__img img{width:100%;border-radius:10px;box-shadow:0 0 0 1px rgba(242,181,27,.35),0 20px 50px rgba(0,0,0,.5)}
+.event__tag{display:inline-block;margin:0 0 14px;padding:4px 12px;border-radius:999px;background:var(--gold-grad);color:#111;font-size:12.5px;font-weight:800}
+.event h2{margin-bottom:16px;font-size:clamp(1.9rem,1.2rem + 2vw,2.9rem);font-weight:800;font-style:italic;line-height:1.08}
+.event h2 em{color:var(--gold)}
+.event p{color:rgba(255,255,255,.8)}
+.event .ticks li{color:#fff}
+.event__cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.event .btn-gold .icon{font-size:19px}
+.event__map{display:inline-flex;align-items:center;gap:8px;color:var(--gold-2);font-weight:600;font-size:14.5px;text-decoration:none;border-bottom:1px solid currentColor}
+.event__map:hover{color:#fff}
+@media (max-width:860px){.event__in{grid-template-columns:1fr}}
+
 /* Poster & video */
 .posters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 .posters button{display:block;padding:0;border:0;border-radius:6px;overflow:hidden;aspect-ratio:16 / 9;background:#e9e6df;cursor:zoom-in;box-shadow:0 4px 14px rgba(0,0,0,.1)}
@@ -380,6 +395,7 @@ section[id]{scroll-margin-top:72px}
       <ul class="nav">
         <li><a href="#utama">Utama</a></li>
         <li><a href="#pakej">Pakej</a></li>
+        <li><a href="#event">Event Hall</a></li>
         <li><a href="#bina-rumah">Bina Rumah</a></li>
         <li><a href="#video">Video</a></li>
         <li><a href="#gallery">Galeri</a></li>
@@ -424,6 +440,29 @@ section[id]{scroll-margin-top:72px}
         <a class="pkg" href="#gallery" data-cat="4"><img src="https://wsrv.nl/?url=brorenodeco.com/wp-content/uploads/2024/11/Interior-design-fluted-wall-tv-02.jpeg&amp;w=1024&amp;we&amp;output=webp&amp;q=74" srcset="https://wsrv.nl/?url=brorenodeco.com/wp-content/uploads/2024/11/Interior-design-fluted-wall-tv-02.jpeg&amp;w=300&amp;we&amp;output=webp&amp;q=74 300w, https://wsrv.nl/?url=brorenodeco.com/wp-content/uploads/2024/11/Interior-design-fluted-wall-tv-02.jpeg&amp;w=768&amp;we&amp;output=webp&amp;q=74 768w, https://wsrv.nl/?url=brorenodeco.com/wp-content/uploads/2024/11/Interior-design-fluted-wall-tv-02.jpeg&amp;w=1024&amp;we&amp;output=webp&amp;q=74 1024w, https://wsrv.nl/?url=brorenodeco.com/wp-content/uploads/2024/11/Interior-design-fluted-wall-tv-02.jpeg&amp;w=1600&amp;we&amp;output=webp&amp;q=74 1080w" sizes="(min-width: 981px) 290px, 46vw" width="1080" height="1080" alt="" loading="lazy" decoding="async"/><div class="pkg__cap"><span class="pkg__ico"><svg class="ico" aria-hidden="true"><use href="#o-fluted"/></svg></span><div><h3>Fluted Wall</h3><p>Dinding lebih moden &amp; premium</p></div></div></a>
         <a class="pkg" href="#gallery" data-cat="13"><img src="https://wsrv.nl/?url=brorenodeco.com/wp-content/uploads/2024/11/bro-reno-deco-09.jpeg&amp;w=1024&amp;we&amp;output=webp&amp;q=74" srcset="https://wsrv.nl/?url=brorenodeco.com/wp-content/uploads/2024/11/bro-reno-deco-09.jpeg&amp;w=300&amp;we&amp;output=webp&amp;q=74 300w, https://wsrv.nl/?url=brorenodeco.com/wp-content/uploads/2024/11/bro-reno-deco-09.jpeg&amp;w=768&amp;we&amp;output=webp&amp;q=74 768w, https://wsrv.nl/?url=brorenodeco.com/wp-content/uploads/2024/11/bro-reno-deco-09.jpeg&amp;w=1024&amp;we&amp;output=webp&amp;q=74 1024w, https://wsrv.nl/?url=brorenodeco.com/wp-content/uploads/2024/11/bro-reno-deco-09.jpeg&amp;w=1600&amp;we&amp;output=webp&amp;q=74 1280w" sizes="(min-width: 981px) 290px, 46vw" width="1280" height="1280" alt="" loading="lazy" decoding="async"/><div class="pkg__cap"><span class="pkg__ico"><svg class="ico" aria-hidden="true"><use href="#o-gate"/></svg></span><div><h3>Pagar Anti-Climb</h3><p>Keselamatan lebih terjamin</p></div></div></a>
         <a class="pkg" href="#gallery" data-cat="14"><img src="https://wsrv.nl/?url=brorenodeco.com/wp-content/uploads/2024/11/bro-reno-deco-28-1.jpeg&amp;w=1024&amp;we&amp;output=webp&amp;q=74" srcset="https://wsrv.nl/?url=brorenodeco.com/wp-content/uploads/2024/11/bro-reno-deco-28-1.jpeg&amp;w=300&amp;we&amp;output=webp&amp;q=74 300w, https://wsrv.nl/?url=brorenodeco.com/wp-content/uploads/2024/11/bro-reno-deco-28-1.jpeg&amp;w=768&amp;we&amp;output=webp&amp;q=74 768w, https://wsrv.nl/?url=brorenodeco.com/wp-content/uploads/2024/11/bro-reno-deco-28-1.jpeg&amp;w=1024&amp;we&amp;output=webp&amp;q=74 1024w, https://wsrv.nl/?url=brorenodeco.com/wp-content/uploads/2024/11/bro-reno-deco-28-1.jpeg&amp;w=1600&amp;we&amp;output=webp&amp;q=74 1280w" sizes="(min-width: 981px) 290px, 46vw" width="1280" height="1280" alt="" loading="lazy" decoding="async"/><div class="pkg__cap"><span class="pkg__ico"><svg class="ico" aria-hidden="true"><use href="#o-tree"/></svg></span><div><h3>Landskap Rumah</h3><p>Halaman lebih indah &amp; teratur</p></div></div></a>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="sec event" id="event" aria-labelledby="event-title">
+    <div class="wrap event__in">
+      <div class="event__img">
+        <img src="https://cdn.jsdelivr.net/gh/syahmiasau/brorenodeco@936064b4692eb02c2389e65b5426a6d87ea6a5b8/media/thumb/event-hall-01.jpg" srcset="https://cdn.jsdelivr.net/gh/syahmiasau/brorenodeco@936064b4692eb02c2389e65b5426a6d87ea6a5b8/media/thumb/event-hall-01.jpg 640w, https://cdn.jsdelivr.net/gh/syahmiasau/brorenodeco@936064b4692eb02c2389e65b5426a6d87ea6a5b8/media/full/event-hall-01.jpg 1280w" sizes="(min-width: 981px) 640px, 100vw" width="1280" height="720" alt="Reka bentuk makeover event hall dengan taman dan pencahayaan" loading="lazy" decoding="async"/>
+      </div>
+      <div class="event__text">
+        <p class="event__tag">Baru</p>
+        <h2 id="event-title">Kami juga <em>makeover event hall!</em></h2>
+        <p>Selain rumah, kami ubah suai dewan dan ruang majlis supaya tampil mewah dan sedia untuk kenduri, majlis perkahwinan dan acara syarikat.</p>
+        <ul class="ticks">
+          <li><svg class="icon" aria-hidden="true"><use href="#g-tick"/></svg>Fasad, anjung &amp; tiang klasik</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#g-tick"/></svg>Pencahayaan, siling &amp; chandelier</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#g-tick"/></svg>Pagar, landskap &amp; laluan tetamu</li>
+        </ul>
+        <div class="event__cta">
+          <a class="btn-gold" href="https://wa.me/60148138485?text=Salam%20BRO%20RENO%20%26%20DEKO%2C%20saya%20nak%20tanya%20tentang%20makeover%20event%20hall%20%2F%20ruang%20majlis." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>Tanya makeover event hall</a>
+          <a class="event__map" href="https://maps.app.goo.gl/Mr4NGikYTotVjSWy9" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Lihat lokasi di Google Maps</a>
+        </div>
       </div>
     </div>
   </section>
