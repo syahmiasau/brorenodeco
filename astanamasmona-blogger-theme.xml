@@ -1,0 +1,414 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:css='false' b:defaultwidgetversion='2' b:layoutsVersion='3' b:responsive='true' b:templateVersion='1.0.0' lang='ms' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<!--
+  Tema Blogger
+  Cara pasang: Blogger > Tema > anak panah sebelah "Sesuaikan" > Edit HTML
+  > padam semua kod lama > tampal fail ini > Simpan.
+  Simpan sandaran tema lama dahulu (Tema > Sandaran).
+-->
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Astana Masmona Wedding &amp; Events | Dewan Majlis Perkahwinan</title>
+<meta name="description" content="Astana Masmona Wedding &amp; Events: dewan dan laman majlis untuk perkahwinan dan acara. Pakej Bronze hingga Platinum dari RM1,500. WhatsApp 014-813 8485."/>
+<meta name="theme-color" content="#8e4b52"/>
+<meta property="og:type" content="website"/>
+<meta property="og:locale" content="ms_MY"/>
+<meta property="og:site_name" content="Astana Masmona Wedding &amp; Events"/>
+<meta property="og:title" content="Astana Masmona | Raikan hari bahagia anda"/>
+<meta property="og:description" content="Dewan &amp; laman majlis perkahwinan. Pakej dari RM1,500."/>
+<meta property="og:image" content="https://cdn.jsdelivr.net/gh/syahmiasau/brorenodeco@39732484f61a0c627699f5aeedf6df16506a9c61/media/astana/venue-01.jpg"/>
+<link rel="icon" href="https://cdn.jsdelivr.net/gh/syahmiasau/brorenodeco@39732484f61a0c627699f5aeedf6df16506a9c61/media/astana/favicon.png"/>
+<link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/syahmiasau/brorenodeco@39732484f61a0c627699f5aeedf6df16506a9c61/media/astana/favicon.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin='anonymous'/>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&amp;family=Jost:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<b:skin version='1.0.0'><![CDATA[
+:root{
+  --ivory:#fbf7f2;
+  --blush:#f6e6e1;
+  --rose:#c98b8b;
+  --wine:#8e4b52;
+  --wine-d:#6e343b;
+  --gold:#b8893b;
+  --gold-l:#e7cf98;
+  --ink:#3a2a2a;
+  --ink-2:#6d5b58;
+  --line:rgba(184,137,59,.35);
+  --wa:#1fb141;
+  --f-head:"Cinzel","Times New Roman",serif;
+  --f:"Jost",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --wrap:1160px;
+  --gutter:clamp(18px,4vw,40px);
+  --sec:clamp(64px,8vw,104px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--f);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+body.lb-open{overflow:hidden}
+img,svg{display:block}
+img{max-width:100%;height:auto}
+a{color:inherit}
+button{font:inherit;color:inherit}
+h1,h2,h3{margin:0;font-family:var(--f-head);font-weight:500;line-height:1.15;color:var(--wine-d)}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:calc(var(--wrap) + 2 * var(--gutter));margin-inline:auto;padding-inline:var(--gutter)}
+.icon{width:1em;height:1em;flex:none;fill:currentColor}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+section[id]{scroll-margin-top:76px}
+.orn{display:flex;align-items:center;justify-content:center;gap:12px;margin:14px auto 0;color:var(--gold)}
+.orn::before,.orn::after{content:"";width:64px;height:1px;background:var(--gold)}
+.orn i{width:7px;height:7px;transform:rotate(45deg);background:var(--gold)}
+
+/* Butang */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:12px 28px;border:0;border-radius:999px;font-family:var(--f);font-size:15px;font-weight:600;letter-spacing:.02em;text-decoration:none;cursor:pointer;transition:background-color .25s,color .25s,box-shadow .25s,transform .2s}
+.btn .icon{font-size:19px}
+.btn--wine{background:var(--wine);color:#fff;box-shadow:0 8px 20px rgba(142,75,82,.28)}
+.btn--wine:hover{background:var(--wine-d)}
+.btn--line{color:var(--wine-d);box-shadow:inset 0 0 0 1.5px var(--wine)}
+.btn--line:hover{background:var(--wine);color:#fff}
+.btn--wa{background:var(--wa);color:#fff}
+.btn--wa:hover{transform:translateY(-1px)}
+
+/* Header */
+.hdr{position:sticky;top:0;z-index:40;background:rgba(251,247,242,.96);border-bottom:1px solid var(--line);transition:box-shadow .25s}
+.hdr.is-scrolled{box-shadow:0 8px 24px rgba(58,42,42,.08)}
+.hdr__in{display:flex;align-items:center;gap:20px;height:76px}
+.brand{display:flex;align-items:center;gap:12px;margin-right:auto;text-decoration:none}
+.brand img{width:56px;height:56px;object-fit:contain;mix-blend-mode:multiply}
+.brand b{display:block;font-family:var(--f-head);font-size:19px;font-weight:700;letter-spacing:.06em;color:var(--wine-d);line-height:1.1}
+.brand small{display:block;font-size:11.5px;letter-spacing:.24em;color:var(--gold)}
+.nav{display:flex;gap:clamp(14px,2.4vw,30px);margin:0;padding:0;list-style:none}
+.nav a{display:block;padding:8px 0;font-size:15px;font-weight:500;text-decoration:none;color:var(--ink-2);border-bottom:1.5px solid transparent;transition:color .2s,border-color .2s}
+.nav a:hover,.nav a[aria-current="true"]{color:var(--wine-d);border-color:var(--gold)}
+.hdr .btn{min-height:44px;padding:9px 20px;font-size:14px}
+.nav-wrap{display:flex;align-items:center;gap:24px}
+.nav-toggle{display:none;width:46px;height:46px;padding:12px 10px;border:0;background:none;color:var(--wine-d);cursor:pointer}
+.nav-toggle span{display:block;height:2px;background:currentColor;transition:transform .25s,opacity .2s}
+.nav-toggle span + span{margin-top:6px}
+.hdr.is-open .nav-toggle span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.hdr.is-open .nav-toggle span:nth-child(2){opacity:0}
+.hdr.is-open .nav-toggle span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+
+/* Hero */
+.hero{position:relative;isolation:isolate;display:flex;align-items:center;min-height:min(86vh,760px);overflow:hidden}
+.hero__bg{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:60% 50%}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(251,247,242,.97) 0%,rgba(251,247,242,.9) 34%,rgba(251,247,242,.35) 62%,rgba(251,247,242,0) 80%)}
+.hero__in{max-width:560px;padding-block:72px}
+.hero__kicker{margin:0 0 14px;font-size:13px;font-weight:600;letter-spacing:.28em;color:var(--gold)}
+.hero h1{font-size:clamp(2.4rem,1.4rem + 3.6vw,4.2rem);line-height:1.05}
+.hero h1 span{display:block;color:var(--rose)}
+.hero__sub{margin:22px 0 32px;font-size:clamp(16px,1.3vw,18px);color:var(--ink-2)}
+.hero__cta{display:flex;flex-wrap:wrap;gap:12px}
+
+/* Tajuk */
+.sec{padding-block:var(--sec)}
+.sec--blush{background:var(--blush)}
+.head{max-width:640px;margin:0 auto clamp(34px,5vw,56px);text-align:center}
+.head h2{font-size:clamp(1.9rem,1.3rem + 2vw,2.8rem)}
+.head p{margin:16px 0 0;color:var(--ink-2)}
+
+/* Tentang dewan */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:center}
+.about__img{position:relative}
+.about__img::before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:1px solid var(--gold);border-radius:14px}
+.about__img img{position:relative;width:100%;border-radius:12px;box-shadow:0 20px 50px rgba(58,42,42,.16)}
+.about h2{margin-bottom:18px;font-size:clamp(1.8rem,1.3rem + 1.6vw,2.6rem)}
+.about p{color:var(--ink-2)}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:12px 20px;margin:24px 0 30px;padding:0;list-style:none}
+.feat li{display:flex;gap:10px;align-items:flex-start;font-weight:500;line-height:1.45}
+.feat .icon{margin-top:3px;font-size:18px;color:var(--gold)}
+
+/* Pakej */
+.pkgs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.pkg{position:relative;display:flex;flex-direction:column;padding:30px 24px 26px;border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:0 10px 30px rgba(58,42,42,.06)}
+.pkg--hi{background:linear-gradient(180deg,#fff 0%,#fdf6ec 100%);border-color:var(--gold);box-shadow:0 18px 40px rgba(184,137,59,.22)}
+.pkg__flag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);padding:4px 14px;border-radius:999px;background:var(--gold);color:#fff;font-size:12px;font-weight:600;white-space:nowrap}
+.pkg__tier{margin:0;font-size:12.5px;font-weight:600;letter-spacing:.24em;color:var(--gold)}
+.pkg h3{margin:6px 0 4px;font-size:21px}
+.pkg__for{margin:0 0 16px;font-size:14px;color:var(--ink-2)}
+.pkg__price{margin:0 0 18px;padding:12px 0;border-block:1px solid var(--line);font-family:var(--f-head);font-size:20px;font-weight:700;color:var(--wine)}
+.pkg__price small{display:block;font-family:var(--f);font-size:12px;font-weight:500;color:var(--ink-2);letter-spacing:.02em}
+.pkg__inc{margin:0 0 6px;font-size:13.5px;font-weight:600;color:var(--wine-d)}
+.pkg ul{display:grid;gap:7px;margin:0 0 22px;padding:0;list-style:none}
+.pkg li{display:flex;gap:8px;font-size:14.5px;line-height:1.45}
+.pkg li .icon{margin-top:3px;font-size:15px;color:var(--gold)}
+.pkg .btn{margin-top:auto;width:100%;min-height:46px;padding:10px 14px;font-size:14px;white-space:nowrap}
+.note{margin:22px 0 0;text-align:center;font-size:13.5px;color:var(--ink-2)}
+.note button{padding:0;border:0;background:none;color:var(--wine);font-weight:600;text-decoration:underline;cursor:pointer}
+
+/* Galeri */
+.gallery{display:grid;grid-template-columns:2fr 1.2fr .8fr;gap:14px}
+.gallery button{display:block;padding:0;border:0;border-radius:12px;overflow:hidden;background:#eee;cursor:zoom-in;box-shadow:0 10px 26px rgba(58,42,42,.1)}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gallery button:hover img{transform:scale(1.03)}
+.gallery button:nth-child(1),.gallery button:nth-child(2){aspect-ratio:auto;height:380px}
+.gallery button:nth-child(3){height:380px}
+
+/* Lokasi */
+.loc{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,56px);align-items:center}
+.loc h2{margin-bottom:14px;font-size:clamp(1.8rem,1.3rem + 1.6vw,2.6rem)}
+.loc p{color:var(--ink-2)}
+.loc__map{overflow:hidden;border:1px solid var(--line);border-radius:14px;background:#eee;aspect-ratio:4 / 3}
+.loc__map iframe{display:block;width:100%;height:100%;border:0}
+.loc__btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+
+/* Tempah */
+.book{position:relative;isolation:isolate;padding-block:clamp(80px,11vw,140px);text-align:center;color:#fff;overflow:hidden}
+.book__bg{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover}
+.book::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(110,52,59,.84),rgba(58,30,34,.9))}
+.book h2{max-width:18ch;margin:0 auto 16px;color:#fff;font-size:clamp(2rem,1.3rem + 2.6vw,3.3rem)}
+.book p{max-width:50ch;margin:0 auto 32px;color:rgba(255,255,255,.85)}
+.book .orn{margin:0 auto 22px;color:var(--gold-l)}
+.book .orn::before,.book .orn::after,.book .orn i{background:var(--gold-l)}
+.book__btns{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.book .btn--line{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.7)}
+.book .btn--line:hover{background:#fff;color:var(--wine-d)}
+
+/* Footer */
+.ftr{padding-block:40px;background:#2e1f21;color:rgba(255,255,255,.75);font-size:14px;text-align:center}
+.ftr img{width:110px;margin:0 auto 14px;border-radius:12px}
+.ftr p{margin:0 0 6px}
+.ftr a{color:var(--gold-l);text-decoration:none}
+
+/* Terapung */
+.fab{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));z-index:45;display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:var(--wa);color:#fff;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.fab .icon{font-size:30px}
+
+/* Lightbox */
+.lb{position:fixed;inset:0;z-index:60;display:grid;place-items:center;padding:56px 12px 24px;background:rgba(30,18,20,.94)}
+.lb[hidden]{display:none}
+.lb img{max-width:100%;max-height:calc(100vh - 90px);max-height:calc(100svh - 90px);width:auto;border-radius:8px}
+.lb__close{position:absolute;top:12px;right:12px;display:grid;place-items:center;width:46px;height:46px;border:0;border-radius:50%;background:rgba(255,255,255,.15);color:#fff;cursor:pointer}
+.lb__close .icon{font-size:22px}
+
+@media (max-width:1024px){
+  .pkgs{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}
+}
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  .nav-wrap{position:fixed;left:0;right:0;top:76px;display:block;padding:8px var(--gutter) 22px;background:var(--ivory);border-bottom:1px solid var(--line);box-shadow:0 18px 36px rgba(58,42,42,.12);opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .2s,transform .2s,visibility .2s}
+  .hdr.is-open .nav-wrap{opacity:1;visibility:visible;transform:none}
+  .nav{flex-direction:column;gap:0}
+  .nav a{padding:13px 0;border-bottom:1px solid var(--line);font-size:16px}
+  .nav-wrap .btn{display:flex;width:100%;margin-top:16px}
+  .hero{min-height:0;flex-direction:column;align-items:stretch}
+  .hero__bg{position:relative;height:280px;z-index:auto}
+  .hero::after{display:none}
+  .hero__in{padding-block:34px 44px}
+  .about,.loc{grid-template-columns:1fr}
+  .about__img{margin:14px 0 0 14px}
+  .gallery{grid-template-columns:1fr 1fr}
+  .gallery button:nth-child(1){grid-column:1 / -1;height:240px}
+  .gallery button:nth-child(2),.gallery button:nth-child(3){height:260px}
+}
+@media (max-width:560px){
+  .brand b{font-size:16px}
+  .brand img{width:46px;height:46px}
+  .pkgs{grid-template-columns:1fr}
+  .feat{grid-template-columns:1fr}
+  .hero__cta .btn,.book__btns .btn{flex:1 1 100%}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition-duration:.01ms!important}
+}
+]]></b:skin>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EventVenue",
+  "name": "Astana Masmona Wedding \u0026 Events",
+  "image": "https://cdn.jsdelivr.net/gh/syahmiasau/brorenodeco@39732484f61a0c627699f5aeedf6df16506a9c61/media/astana/venue-01.jpg",
+  "telephone": "+60148138485",
+  "geo": {"@type": "GeoCoordinates", "latitude": 3.1417572, "longitude": 101.4203568},
+  "hasMap": "https://maps.app.goo.gl/Mr4NGikYTotVjSWy9"
+}
+</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></symbol>
+  <symbol id="i-gem" viewBox="0 0 24 24"><path d="M6 3h12l4 6-10 12L2 9zm1.2 2L4.6 9h3.9l1.4-4zm4.8 0-1.4 4h2.8zm2.1 0 1.4 4h3.9l-2.6-4zM4.9 11l5.9 7.1L8.6 11zm5.8 0L12 15.6l1.3-4.6zm4.7 0-2.2 7.1 5.9-7.1z"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+</svg>
+
+<header class="hdr">
+  <div class="wrap hdr__in">
+    <a class="brand" href="#utama"><img src="https://cdn.jsdelivr.net/gh/syahmiasau/brorenodeco@39732484f61a0c627699f5aeedf6df16506a9c61/media/astana/logo.jpg" width="360" height="360" alt=""/><span><b>ASTANA MASMONA</b><small>WEDDING &amp; EVENTS</small></span></a>
+    <nav class="nav-wrap" id="menu" aria-label="Menu utama">
+      <ul class="nav">
+        <li><a href="#dewan">Dewan</a></li>
+        <li><a href="#pakej">Pakej</a></li>
+        <li><a href="#galeri">Galeri</a></li>
+        <li><a href="#lokasi">Lokasi</a></li>
+      </ul>
+      <a class="btn btn--wine" href="https://wa.me/60148138485?text=Salam%20Astana%20Masmona%2C%20saya%20nak%20semak%20tarikh%20kosong%20untuk%20majlis.%20Tarikh%3A%20" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>Tempah tarikh</a>
+    </nav>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Buka menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="utama" aria-labelledby="hero-title">
+    <img class="hero__bg" src="https://cdn.jsdelivr.net/gh/syahmiasau/brorenodeco@39732484f61a0c627699f5aeedf6df16506a9c61/media/astana/venue-01.jpg" srcset="https://cdn.jsdelivr.net/gh/syahmiasau/brorenodeco@39732484f61a0c627699f5aeedf6df16506a9c61/media/astana/venue-01-768.jpg 768w, https://cdn.jsdelivr.net/gh/syahmiasau/brorenodeco@39732484f61a0c627699f5aeedf6df16506a9c61/media/astana/venue-01.jpg 1280w" sizes="100vw" width="1280" height="720" alt="Astana Masmona, dewan majlis dengan laman dan anjung bertiang" fetchpriority="high"/>
+    <div class="wrap">
+      <div class="hero__in">
+        <p class="hero__kicker">WEDDING &amp; EVENTS</p>
+        <h1 id="hero-title">Raikan hari bahagia <span>di Astana Masmona</span></h1>
+        <p class="hero__sub">Dewan dan laman majlis yang anggun untuk perkahwinan, kenduri dan acara anda, dari majlis intimate 50 tetamu hingga majlis besar 300+ tetamu.</p>
+        <div class="hero__cta">
+          <a class="btn btn--wine" href="https://wa.me/60148138485?text=Salam%20Astana%20Masmona%2C%20saya%20nak%20semak%20tarikh%20kosong%20untuk%20majlis.%20Tarikh%3A%20" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>Semak tarikh kosong</a>
+          <a class="btn btn--line" href="#pakej">Lihat pakej</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="dewan" aria-labelledby="dewan-title">
+    <div class="wrap about">
+      <div class="about__img">
+        <img src="https://cdn.jsdelivr.net/gh/syahmiasau/brorenodeco@39732484f61a0c627699f5aeedf6df16506a9c61/media/astana/venue-02-640.jpg" srcset="https://cdn.jsdelivr.net/gh/syahmiasau/brorenodeco@39732484f61a0c627699f5aeedf6df16506a9c61/media/astana/venue-02-640.jpg 640w, https://cdn.jsdelivr.net/gh/syahmiasau/brorenodeco@39732484f61a0c627699f5aeedf6df16506a9c61/media/astana/venue-02.jpg 1254w" sizes="(min-width: 861px) 540px, 92vw" width="1254" height="1254" alt="Pintu masuk Astana Masmona dengan laman dan anjung majlis" loading="lazy" decoding="async"/>
+      </div>
+      <div>
+        <h2 id="dewan-title">Ruang majlis yang anggun &amp; selesa</h2>
+        <p>Astana Masmona menggabungkan dewan, anjung dan laman dalam satu kawasan, sesuai untuk akad nikah, resepsi dan majlis keluarga. Pasukan kami bantu dari dekorasi pelamin hingga susun atur meja tetamu.</p>
+        <ul class="feat">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-gem"/></svg>Dewan &amp; anjung bertiang</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-gem"/></svg>Laman untuk majlis luar</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-gem"/></svg>Dekorasi pelamin &amp; lighting</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-gem"/></svg>50 hingga 300+ tetamu</li>
+        </ul>
+        <a class="btn btn--wine" href="https://wa.me/60148138485?text=Salam%20Astana%20Masmona%2C%20saya%20nak%20semak%20tarikh%20kosong%20untuk%20majlis.%20Tarikh%3A%20" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>Tanya tentang dewan</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec--blush" id="pakej" aria-labelledby="pakej-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="pakej-title">Pakej Perkahwinan</h2>
+        <div class="orn"><i></i></div>
+        <p>Pilih pakej ikut saiz majlis anda. Setiap pakej termasuk semua yang ada dalam pakej sebelumnya.</p>
+      </div>
+      <div class="pkgs">
+        <article class="pkg"><p class="pkg__tier">PAKEJ BRONZE</p><h3>Intimate &amp; Simple</h3><p class="pkg__for">Majlis kecil / intimate (50–100 tetamu)</p><p class="pkg__price">RM1,500 – RM2,500<small>anggaran harga</small></p><p class="pkg__inc">Termasuk:</p><ul><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Dekorasi asas pelamin &amp; meja VIP</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Hiasan meja makan tetamu</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Backdrop pelamin + lighting ringkas</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Setup awal &amp; breakdown</li></ul><a class="btn btn--wine" href="https://wa.me/60148138485?text=Salam%20Astana%20Masmona%2C%20saya%20berminat%20dengan%20Pakej%20Bronze%20%28Intimate%20%26%20Simple%29.%20Tarikh%20majlis%3A%20" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>Tanya pakej Bronze</a></article>
+        <article class="pkg"><p class="pkg__tier">PAKEJ SILVER</p><h3>Elegant Wedding</h3><p class="pkg__for">Majlis standard (100–200 tetamu)</p><p class="pkg__price">RM3,000 – RM5,000<small>anggaran harga</small></p><p class="pkg__inc">Semua dalam Bronze, tambah:</p><ul><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Pelamin tema elegan</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Props foto untuk tetamu</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Aisle carpet + chair covers</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Lighting lebih cantik</li></ul><a class="btn btn--wine" href="https://wa.me/60148138485?text=Salam%20Astana%20Masmona%2C%20saya%20berminat%20dengan%20Pakej%20Silver%20%28Elegant%20Wedding%29.%20Tarikh%20majlis%3A%20" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>Tanya pakej Silver</a></article>
+        <article class="pkg"><p class="pkg__tier">PAKEJ GOLD</p><h3>Premium Celebration</h3><p class="pkg__for">Majlis besar, penuh butiran</p><p class="pkg__price">RM6,000 – RM9,000<small>anggaran harga</small></p><p class="pkg__inc">Semua dalam Silver, tambah:</p><ul><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Setup dekorasi lengkap (pelamin, photobooth &amp; signing table)</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Fresh florals / bunga segar</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Lighting premium</li></ul><a class="btn btn--wine" href="https://wa.me/60148138485?text=Salam%20Astana%20Masmona%2C%20saya%20berminat%20dengan%20Pakej%20Gold%20%28Premium%20Celebration%29.%20Tarikh%20majlis%3A%20" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>Tanya pakej Gold</a></article>
+        <article class="pkg pkg--hi"><p class="pkg__tier">PAKEJ PLATINUM</p><h3>Luxury Wedding Experience</h3><p class="pkg__for">Majlis high-end atau besar (300+ tetamu)</p><p class="pkg__price">RM10,000 – RM15,000+<small>anggaran harga</small></p><p class="pkg__inc">Semua dalam Gold, tambah:</p><ul><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Full custom theme</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Lighting profesional + sound ambience</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Koordinasi pasukan semasa hari majlis</li><li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Konsultasi percuma + onsite coordinator</li></ul><a class="btn btn--wine" href="https://wa.me/60148138485?text=Salam%20Astana%20Masmona%2C%20saya%20berminat%20dengan%20Pakej%20Platinum%20%28Luxury%20Wedding%20Experience%29.%20Tarikh%20majlis%3A%20" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>Tanya pakej Platinum</a></article>
+      </div>
+      <p class="note">Harga dalam RM ialah anggaran dan boleh berubah. <button type="button" data-lb="https://cdn.jsdelivr.net/gh/syahmiasau/brorenodeco@39732484f61a0c627699f5aeedf6df16506a9c61/media/astana/pakej-poster.jpg">Lihat poster pakej</button></p>
+    </div>
+  </section>
+
+  <section class="sec" id="galeri" aria-labelledby="galeri-title">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="galeri-title">Galeri</h2>
+        <div class="orn"><i></i></div>
+      </div>
+      <div class="gallery">
+        <button type="button" data-lb="https://cdn.jsdelivr.net/gh/syahmiasau/brorenodeco@39732484f61a0c627699f5aeedf6df16506a9c61/media/astana/venue-01.jpg" aria-label="Besarkan gambar hadapan dewan"><img src="https://cdn.jsdelivr.net/gh/syahmiasau/brorenodeco@39732484f61a0c627699f5aeedf6df16506a9c61/media/astana/venue-01-768.jpg" width="1280" height="720" alt="Hadapan Astana Masmona waktu senja" loading="lazy" decoding="async"/></button>
+        <button type="button" data-lb="https://cdn.jsdelivr.net/gh/syahmiasau/brorenodeco@39732484f61a0c627699f5aeedf6df16506a9c61/media/astana/venue-02.jpg" aria-label="Besarkan gambar pintu masuk"><img src="https://cdn.jsdelivr.net/gh/syahmiasau/brorenodeco@39732484f61a0c627699f5aeedf6df16506a9c61/media/astana/venue-02-640.jpg" width="1254" height="1254" alt="Pintu masuk dan laman Astana Masmona" loading="lazy" decoding="async"/></button>
+        <button type="button" data-lb="https://cdn.jsdelivr.net/gh/syahmiasau/brorenodeco@39732484f61a0c627699f5aeedf6df16506a9c61/media/astana/pakej-poster.jpg" aria-label="Besarkan poster pakej"><img src="https://cdn.jsdelivr.net/gh/syahmiasau/brorenodeco@39732484f61a0c627699f5aeedf6df16506a9c61/media/astana/pakej-poster-480.jpg" width="853" height="1280" alt="Poster pakej perkahwinan Astana Masmona" loading="lazy" decoding="async"/></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec--blush" id="lokasi" aria-labelledby="lokasi-title">
+    <div class="wrap loc">
+      <div>
+        <h2 id="lokasi-title">Lokasi</h2>
+        <p>Datang melawat dan lihat sendiri ruang majlis sebelum membuat tempahan. WhatsApp kami dahulu untuk tetapkan masa lawatan.</p>
+        <div class="loc__btns">
+          <a class="btn btn--wine" href="https://maps.app.goo.gl/Mr4NGikYTotVjSWy9" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Buka Google Maps</a>
+          <a class="btn btn--line" href="https://wa.me/60148138485?text=Salam%20Astana%20Masmona%2C%20saya%20nak%20tetapkan%20masa%20untuk%20melawat%20dewan." target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>Tetapkan lawatan</a>
+        </div>
+      </div>
+      <div class="loc__map"><iframe src="https://www.google.com/maps?q=3.1417572,101.4203568&amp;z=16&amp;output=embed" title="Peta lokasi Astana Masmona" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+    </div>
+  </section>
+
+  <section class="book" id="tempah" aria-labelledby="tempah-title">
+    <img class="book__bg" src="https://cdn.jsdelivr.net/gh/syahmiasau/brorenodeco@39732484f61a0c627699f5aeedf6df16506a9c61/media/astana/venue-01-768.jpg" width="1280" height="720" alt="" loading="lazy" decoding="async"/>
+    <div class="wrap">
+      <div class="orn"><i></i></div>
+      <h2 id="tempah-title">Tempah tarikh majlis anda</h2>
+      <p>Tarikh hujung minggu cepat penuh. Hantar tarikh, anggaran bilangan tetamu dan pakej pilihan, kami akan balas secepat mungkin.</p>
+      <div class="book__btns">
+        <a class="btn btn--wa" href="https://wa.me/60148138485?text=Salam%20Astana%20Masmona%2C%20saya%20nak%20semak%20tarikh%20kosong%20untuk%20majlis.%20Tarikh%3A%20" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp 014-813 8485</a>
+        <a class="btn btn--line" href="tel:+60148138485"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Telefon</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <img src="https://cdn.jsdelivr.net/gh/syahmiasau/brorenodeco@39732484f61a0c627699f5aeedf6df16506a9c61/media/astana/logo.jpg" width="360" height="360" alt="Astana Masmona Wedding &amp; Events" loading="lazy"/>
+    <p>Astana Masmona Wedding &amp; Events</p>
+    <p><a href="tel:+60148138485">014-813 8485</a> · <a href="https://maps.app.goo.gl/Mr4NGikYTotVjSWy9" target="_blank" rel="noopener">Lokasi</a></p>
+    <p>© Astana Masmona. Hak cipta terpelihara.</p>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/60148138485?text=Salam%20Astana%20Masmona%2C%20saya%20nak%20semak%20tarikh%20kosong%20untuk%20majlis.%20Tarikh%3A%20" target="_blank" rel="noopener" aria-label="WhatsApp Astana Masmona"><svg class="icon" aria-hidden="true"><use href="#i-wa"/></svg></a>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Paparan gambar" hidden='hidden'>
+  <button class="lb__close" type="button" aria-label="Tutup"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+  <img alt=""/>
+</div>
+
+<script>//<![CDATA[
+(() => {
+  'use strict';
+  const hdr = document.querySelector('.hdr');
+  const toggle = hdr.querySelector('.nav-toggle');
+  const onScroll = () => hdr.classList.toggle('is-scrolled', window.scrollY > 8);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  const setMenu = open => {
+    hdr.classList.toggle('is-open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.setAttribute('aria-label', open ? 'Tutup menu' : 'Buka menu');
+  };
+  toggle.addEventListener('click', () => setMenu(!hdr.classList.contains('is-open')));
+  hdr.querySelectorAll('.nav-wrap a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+
+  const links = [...hdr.querySelectorAll('.nav a')];
+  if ('IntersectionObserver' in window) {
+    const spy = new IntersectionObserver(es => es.forEach(e => {
+      if (!e.isIntersecting) return;
+      links.forEach(a => a.toggleAttribute('aria-current', a.getAttribute('href') === '#' + e.target.id));
+      links.forEach(a => { if (a.hasAttribute('aria-current')) a.setAttribute('aria-current', 'true'); });
+    }), { rootMargin: '-45% 0px -50% 0px' });
+    document.querySelectorAll('main section[id]').forEach(s => spy.observe(s));
+  }
+
+  const lb = document.getElementById('lb');
+  const lbImg = lb.querySelector('img');
+  const close = lb.querySelector('.lb__close');
+  let last = null;
+  const shut = () => { lb.hidden = true; document.body.classList.remove('lb-open'); if (last) last.focus(); };
+  document.querySelectorAll('[data-lb]').forEach(b => b.addEventListener('click', () => {
+    last = b;
+    lbImg.src = b.dataset.lb;
+    lbImg.alt = (b.querySelector('img') || {}).alt || 'Poster pakej perkahwinan';
+    lb.hidden = false;
+    document.body.classList.add('lb-open');
+    close.focus();
+  }));
+  close.addEventListener('click', shut);
+  lb.addEventListener('click', e => { if (e.target === lb) shut(); });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') { if (!lb.hidden) shut(); else if (hdr.classList.contains('is-open')) setMenu(false); }
+  });
+})();
+//]]></script>
+<b:section class='bx-hidden' id='bx-main' maxwidgets='1' showaddelement='no' style='display:none'/>
+</body>
+</html>
